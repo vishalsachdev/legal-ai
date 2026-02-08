@@ -31,23 +31,24 @@ Complete this **before** lecture day. Items marked ★ are critical path.
   - "What do students usually get wrong about class definitions?"
   - "What's a common settlement fairness mistake?"
 
-### Tech Decisions ★
+### Tech Decisions (Zoom Delivery) ★
 
-- [ ] **Determine exercise delivery mode**
+- [ ] **Exercise delivery: Google Docs** (the only practical option for Zoom)
+  - Create a **Google Doc template** from `exercises/student-exercise.md`
+  - Either: one shared doc with named sections per pair, OR individual copies per pair
+  - **Recommendation**: One shared doc. You can peek at all pairs' work without joining breakout rooms.
+  - Set permissions to "Anyone with the link can edit"
 
-  | Mode | Requirements | Best When |
-  |------|-------------|-----------|
-  | **A: Full tech** | Students have laptops + Claude access | Small class, tech-comfortable |
-  | **B: Paper/Docs** | Shared Google Doc link OR paper handouts | Large class, limited tech |
-  | **C: Mixed** | 2-3 shared laptops + paper for rest | Medium class, want some live testing |
+- [ ] **Breakout room plan**
+  - Ask instructor for class roster OR use Zoom's automatic pairing
+  - Pre-assign rooms if you have the roster; otherwise auto-assign into pairs
+  - Make sure both you and instructor are co-hosts (needed to move freely between rooms)
 
-  **Recommendation**: Default to Mode C. Most students write on paper or a Google Doc. You and 2-3 volunteers use shared laptops to test at the end. This is the most resilient option.
-
-- [ ] **If Mode A**: Determine Claude access method
+- [ ] **Optional: Claude access for students**
   - claude.ai (free tier works for this exercise)
-  - Claude Code CLI (requires install — may be too much setup friction)
-  - API playground
-  - **Easiest path**: claude.ai in a browser. Students paste their skill section into the system prompt or conversation.
+  - Students can paste their skill section into the system prompt and test independently
+  - **Not required** — you test 1-2 examples live in the debrief
+  - If you want students testing, share a brief "how to test your skill" note in chat
 
 ---
 
@@ -55,9 +56,11 @@ Complete this **before** lecture day. Items marked ★ are critical path.
 
 ### Materials Preparation
 
-- [ ] **Print or share exercise handout** (`exercises/student-exercise.md`)
-  - Print: 1 per pair of students (round up)
-  - Or: Share via course LMS / Google Drive link
+- [ ] **Create shared Google Doc** from `exercises/student-exercise.md`
+  - Include the template, hints, and test scenario
+  - Add a section header for each pair (e.g., "Pair 1: [names]", "Pair 2: [names]")
+  - Or create individual copies — one per pair
+  - Test the link — make sure "anyone with link can edit" works
 
 - [ ] **Prepare the "before/after" demo**
   - Run the generic prompt WITHOUT a skill and save the output as a screenshot (backup if internet fails)
@@ -70,47 +73,58 @@ Complete this **before** lecture day. Items marked ★ are critical path.
 
 - [ ] **Test the full demo flow once**
   - Run the pharma case through triage → get output → edit certification skill → re-run → see updated output
-  - Make sure the cycle works smoothly
+  - **Test via screen share** — make sure text is readable at Zoom resolution
   - Time yourself — the demo portions should take about 7-8 min total
 
-### Logistics
+- [ ] **Prepare a "links to paste in chat" note** (have this ready to copy-paste):
+  ```
+  Exercise template: [Google Doc link]
+  Example skill (triage): [link to raw SKILL.md on GitHub or in shared drive]
+  Student Guide: [link]
+  ```
 
-- [ ] **Confirm room setup**
-  - Projector or large screen (must be visible from back row)
-  - Podium or table for your laptop
-  - Whiteboard or second screen (nice to have for collecting student answers)
+### Logistics (Zoom)
 
-- [ ] **Confirm class size** (affects pair count and handout quantity)
-
+- [ ] **Get the Zoom link** from the instructor (or create your own meeting)
+- [ ] **Confirm you'll be host or co-host** — ask instructor to set this up before the session
+- [ ] **Confirm class size** (affects breakout room count — 1 room per pair)
 - [ ] **Confirm session duration** (design assumes 90 min — adjust buffer if shorter)
+- [ ] **Test Zoom screen sharing** — can you share a specific window (not full desktop)?
+  - Share only the text editor / Claude window, NOT your full screen (avoids showing notifications, other tabs)
 
 ---
 
-## Day Of (Arrive 15 Min Early)
+## Day Of (Join Zoom 15 Min Early)
 
 ### Tech Setup ★
 
-- [ ] **Laptop connected to projector**, resolution readable from back
-- [ ] **Internet working** — test by loading claude.ai
+- [ ] **Join Zoom** — confirm you're host or co-host
+- [ ] **Internet stable** — test by loading claude.ai AND running a Zoom screen share test
+- [ ] **Close unnecessary apps** — you need CPU for Zoom + Claude + screen sharing
 - [ ] **Three tabs/windows ready**:
   1. Claude with `class-action-triage` loaded (Phase 1/3 demo)
   2. Text editor with `class-action-certification` SKILL.md open (Phase 4 live edit)
   3. Claude with `case-valuation` loaded (Phase 6 testing)
-- [ ] **Font size large enough** — if projecting a text editor, use 18pt+ font
-- [ ] **Backup screenshots saved** on desktop (in case internet dies)
+- [ ] **Font size 18pt+** in your text editor — test by sharing screen and checking readability
+- [ ] **Backup screenshots saved** on desktop (in case Claude or internet dies)
+- [ ] **Google Doc exercise link** copied to clipboard, ready to paste in chat
 
-### Room Setup
+### Zoom Setup
 
-- [ ] **Handouts distributed** (on chairs or at front for pickup)
-- [ ] **Timer visible** to you (phone on podium, or laptop clock)
+- [ ] **Breakout rooms created** (pairs — manual or automatic)
+- [ ] **Chat enabled** for all participants
+- [ ] **Screen sharing set** to share a specific window (not full desktop)
+- [ ] **Timer visible** to you (phone next to laptop, or a timer app)
   - Set alerts at 0:10, 0:20, 0:30, 0:40, 1:10
+- [ ] **Gallery view** for Phase 4 (so you can see students reacting during collaborative build)
 
-### Instructor Sync (5 min)
+### Instructor Sync on Zoom (5 min before students join)
 
 - [ ] **Quick reminder of the plan**:
   - "I'll tee you up at three specific moments: after the demo, during the collaborative build, and during the debrief"
-  - "During the exercise, let's split — you take one side of the room, I'll take the other"
+  - "During the exercise, you rotate through breakout rooms I'm not in. Also keep an eye on Zoom chat."
   - "Law questions go to you, skill-structure questions come to me"
+- [ ] **Confirm they're co-host** and can move freely between breakout rooms
 - [ ] **Confirm they're okay with the opening frame**: "I'm not a lawyer, I need YOUR expertise"
 
 ---
@@ -135,10 +149,10 @@ Swap the exercise topic. Options:
 All follow the same GREEN/YELLOW/RED pattern. Update the student handout accordingly.
 
 ### Class is Much Smaller/Larger Than Expected
-- **< 10 students**: Skip pairs, everyone works individually. More 1-on-1 coaching during exercise.
-- **10-20 students**: Pairs as designed. Mode C works well.
-- **20-40 students**: Pairs. Mode B (paper/docs). Collect 2-3 best sections for live testing in debrief.
-- **40+ students**: Groups of 3-4 instead of pairs. Mode B only. Have instructor help collect and evaluate.
+- **< 10 students**: Skip breakout rooms, everyone works in main room with a partner. More direct interaction.
+- **10-20 students**: Pairs in breakout rooms as designed. You and instructor can visit all rooms.
+- **20-40 students**: Pairs in breakout rooms. You can only visit ~half the rooms. Lean on Google Docs to monitor progress remotely.
+- **40+ students**: Groups of 3-4 per breakout room. Have instructor help monitor Google Docs and evaluate.
 
 ### You Run Out of Time
 Priority order (cut from bottom):
@@ -151,11 +165,19 @@ Priority order (cut from bottom):
 Redirect to the instructor. Then:
 > "The lawyers who'll struggle are the ones who can't tell AI what good work looks like. What you're learning today — encoding expertise — is the skill that keeps you irreplaceable."
 
+### Zoom Fatigue / Low Energy
+- **Use chat aggressively** — "Drop your answer in chat" is lower-friction than unmuting
+- **Call on students by name** — "Maria, what factors did your pair choose?" (prevents hiding behind muted cameras)
+- **The breakout rooms ARE the energy** — small-group work is where engagement happens on Zoom
+- **Keep your webcam on and react visibly** — nod, smile, lean in when students share
+
 ---
 
 ## Post-Lecture
 
 - [ ] **Share materials** with instructor for distribution (or post to LMS)
 - [ ] **Send the class-built skill** from Phase 4 to students (the one you built together — it's theirs)
+- [ ] **Share the Google Doc** as a read-only archive so students can see each other's work
 - [ ] **Optional**: Offer to test 3-5 student submissions and share the AI output back
 - [ ] **Optional**: Provide your email/contact for students who want to explore further
+- [ ] **Save the Zoom recording** if the session was recorded (check with instructor on policy)

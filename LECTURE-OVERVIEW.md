@@ -6,6 +6,7 @@
 ## Overview
 
 **Audience**: Law students
+**Delivery**: Zoom (remote)
 **Instructor**: Course professor (law expert) — your co-pilot for the session
 **Guest Lecturer**: AI/Claude expert (not a lawyer)
 **Core Message**: AI is powerful but dumb without YOUR legal expertise. Skills are written in plain English — only you can build them.
@@ -121,17 +122,19 @@ Show the THREE patterns (30 seconds each, don't belabor):
 
 **Why this task**: It's constrained enough to start immediately, legal enough to require real knowledge, and produces a testable artifact. Students can reference Rule 23(e) and the fairness hearing framework they've studied.
 
-**How it works**:
-- **Option A (tech available)**: Students write in a text editor or Google Doc, one pair tests live with Claude
-- **Option B (no tech)**: Students write on paper/Google Docs, instructor validates the legal content, you test 1-2 examples at the end
-- **Option C (mixed)**: Most write, 2-3 volunteer pairs use a shared laptop to test
+**How it works (Zoom)**:
+- Students work in **breakout rooms** (pairs), writing in a shared Google Doc per pair
+- Share a Google Doc template link in chat before sending them to breakouts
+- You and instructor **rotate through breakout rooms** during the exercise (2-3 min per room)
+- Law questions go to the instructor; skill-structure questions go to you
+- Students can also post questions in Zoom chat — instructor monitors chat while you rotate rooms
 
 **Micro-discussions woven in** (do NOT save these for the end):
 
-- **At 10 minutes** — Pause: "Who's stuck on what factors to include? Who found an edge case?" (2-3 min discussion)
-- **At 20 minutes** — Pause: "Who made a judgment call the AI couldn't make for them? What was it?" (2-3 min discussion)
+- **At 10 minutes** — Bring everyone back to main room: "Who's stuck on what factors to include? Who found an edge case?" (2-3 min discussion)
+- **At 20 minutes** — Bring everyone back: "Who made a judgment call the AI couldn't make for them? What was it?" (2-3 min discussion)
 
-**Instructor role during exercise**: Walk the room with you. When students ask "should I include X?" — that's the instructor's moment. They validate the legal reasoning while you validate the skill structure.
+**Instructor role during exercise**: Co-host on Zoom. Rotate through breakout rooms you're not in. Monitor chat for questions. When students ask "should I include X?" — that's the instructor's moment.
 
 ### Phase 6: Debrief + What Now (10 min)
 
@@ -224,15 +227,17 @@ If time allows:
 - Review the `class-action-certification` skill (you'll validate student contributions during Phase 4)
 - Prepare 1-2 "what students usually get wrong" points about class definitions and settlement fairness
 
-### During the Lecture
+### During the Lecture (Zoom)
 
 | Phase | Your Role |
 |-------|-----------|
-| **Phase 1** | Sit in audience. You're a student today (builds solidarity). |
-| **Phase 3** | React to demo output: "That's reasonable, but I'd add..." |
-| **Phase 4** | Validate student answers. Add nuance. Push back on oversimplifications. |
-| **Phase 5** | Walk the room. Answer legal questions. The guest lecturer handles skill-structure questions. |
+| **Phase 1** | Camera on, react visibly. You're a participant today (builds solidarity). |
+| **Phase 3** | Unmute and react to demo output: "That's reasonable, but I'd add..." |
+| **Phase 4** | Validate student answers in real-time. Add nuance. Push back on oversimplifications. |
+| **Phase 5** | Rotate through breakout rooms (opposite set from guest lecturer). Monitor Zoom chat for questions. |
 | **Phase 6** | Evaluate student sections for legal accuracy. Assign the follow-up. |
+
+**Zoom logistics**: You must be a **co-host** so you can create/manage breakout rooms and rotate freely.
 
 ### After the Lecture
 - Assign the follow-up exercise (refine → test → reflect)
