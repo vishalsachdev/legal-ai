@@ -7,24 +7,24 @@ Print this. Keep it on the podium. It's your safety net.
 
 ## Pre-Session (Join 15 min early)
 
-### Zoom Setup
-- [ ] You are **host or co-host** (needed to share screen and manage breakout rooms)
-- [ ] Instructor is **co-host** (needed to rotate through breakout rooms independently)
-- [ ] **Breakout rooms pre-configured**: pairs of students, set to "manual" assignment
-  - If you don't know the roster, use "automatic" assignment into pairs
-- [ ] Screen sharing enabled for host
-- [ ] Chat enabled for everyone (students will use chat during Phase 4)
-- [ ] **Shared Google Doc** ready with exercise template (paste link in chat at Phase 5)
-  - Create one copy per breakout room, or one shared doc with sections per pair
+### Hybrid Setup — You're Remote, Class is In-Person
+The projector shows your Zoom (your face + screen share). Room has mic + camera so you can see/hear students.
 
-### Your Desktop
+### Classroom (Instructor handles this)
+- [ ] Projector showing Zoom — large enough to read your shared screen from back row
+- [ ] Room mic — so you can hear students, not just the instructor
+- [ ] Camera showing the class — even a laptop webcam at the podium works
+- [ ] Google Doc exercise link ready to share with students (on board, projector, or LMS)
+
+### Your Desktop (at Home/Office)
 - [ ] Claude Code open, `class-action-triage` skill loaded and ready
 - [ ] Second browser tab: empty text editor (for Phase 4 live build)
 - [ ] Third tab: the `class-action-certification` SKILL.md displayed (for Phase 4 reference)
-- [ ] Student exercise link ready to paste in Zoom chat
-- [ ] **Share screen on the text editor / Claude output** — make font 18pt+ so it's readable on small screens
-- [ ] Quick sync with instructor on Zoom: "You're my law expert today. I'll tee you up at specific moments."
-- [ ] Test your internet — you need live Claude responses AND stable Zoom
+- [ ] Shared Google Doc with exercise template — link sent to instructor
+- [ ] **Share screen on the text editor / Claude output** — font 18pt+ so it reads on the projected screen
+- [ ] **Private text channel with instructor** open (iMessage/Slack/Zoom DM) for coordination
+- [ ] Quick sync with instructor: "You're my law expert AND my body in the room. During the exercise, you walk the room — I'll watch the Google Docs from here."
+- [ ] Test internet — you need stable video + screen share for 90 min
 
 ---
 
@@ -149,9 +149,9 @@ Let the instructor react for 1-2 minutes. They might say:
 ### 0:31 — Elicit Elements (4 min)
 
 **Say**:
-> "What makes a good class definition? What elements does it need? Drop your answers in the Zoom chat — or unmute and tell me."
+> "What makes a good class definition? What elements does it need? Call them out — [Instructor] will make sure I hear you."
 
-**Collect answers from chat and spoken responses** (type them on screen as they come in):
+**Collect answers from the room** (type them on screen as students call them out). If the room mic is weak, the instructor repeats answers for you:
 
 Expected answers (if they stall, prompt with "What boundaries does a class need?"):
 - Temporal bounds (when did the harm occur?)
@@ -225,60 +225,59 @@ Show the output — it now includes a drafted class definition with temporal bou
 
 ### 0:40 — Task Introduction (3 min)
 
-**DO**: Paste the Google Doc exercise link in Zoom chat.
+**Say** (to the instructor):
+> "[Instructor], can you share the exercise link with the class?"
+
+**Instructor** puts the Google Doc link on the board/projector/LMS.
 
 **Say**:
-> "Your turn. I just dropped a link in the chat — that's your exercise template. You're going to add a section to the case-valuation skill. The section: **Settlement Fairness Analysis**."
+> "Your turn. [Instructor] is sharing a link to your exercise template. You're going to add a section to the case-valuation skill. The section: **Settlement Fairness Analysis**."
 >
 > "When a class action settles, a court has to approve it. There are specific factors courts look at. Your job: encode those factors into a skill section that an AI can use."
 >
-> "You need three things: (1) the factors courts consider, (2) a red-flag checklist, and (3) GREEN/YELLOW/RED classification. You'll work in pairs in breakout rooms. You have 25 minutes."
+> "You need three things: (1) the factors courts consider, (2) a red-flag checklist, and (3) GREEN/YELLOW/RED classification. Work in pairs. You have 25 minutes."
 
 **Say**:
-> "If you're stuck, look at how the triage skill does GREEN/YELLOW/RED. Use the template in the doc. [Instructor] and I will both rotate through breakout rooms. Law questions go to [Instructor]. Skill-structure questions come to me. You can also drop questions in the Zoom chat."
+> "If you're stuck, look at how the triage skill does GREEN/YELLOW/RED. Use the template in the doc. [Instructor] is walking the room — law questions go to them. If you need me specifically, wave at the camera or drop a question in your Google Doc and I'll see it."
 
-**DO**: Open breakout rooms. Send students to their pairs.
+### 0:43 — Students Work In-Person, You Monitor Remotely (7 min)
 
-### 0:43 — Students Work in Breakout Rooms (7 min)
+**Instructor**: Walk the room. Coach pairs face-to-face. This is where being in-person matters most.
 
-**DO**: Rotate through 3-4 breakout rooms (2 min each). Observe. Note who's stuck, who's flying, who has interesting ideas.
+**You**: Open each pair's Google Doc in browser tabs. Watch them write in real-time. Drop quick comments or suggestions in the margins ("Good factor — what would make it YELLOW vs RED?"). Flag strong work to instructor via DM.
 
-**Instructor**: Rotate through the OTHER breakout rooms. Answer legal content questions.
-
-**Look for**: Students who say "should I include..." — that's a sign they're engaging with real judgment calls. Note their names for the debrief.
-
-**Monitor Zoom chat** between room visits for questions.
+**Look for**: Pairs making interesting judgment calls. Note which docs you'll pull up for the debrief demo.
 
 ### 0:50 — Micro-Discussion #1 (3 min)
 
-**DO**: Close breakout rooms (bring everyone back to main room).
+**Instructor** gets the room's attention: "Pens down for two minutes."
 
-**Say**:
+**Say** (from screen):
 > "Quick check-in. Who's stuck on what factors to include?"
 
-Take 2-3 answers (unmute or chat). Brief discussion.
+**Instructor** calls on 2-3 students. If you can't hear clearly, instructor repeats the answer.
 
 > "Did anyone find an edge case — something where it's not clear if a settlement is fair or not?"
 
 Take 1-2 answers. Say:
 > "That ambiguity? That's exactly what a skill needs to capture. Add it as a YELLOW condition."
 
-**DO**: Re-open breakout rooms. Send students back.
+**Instructor**: "Back to work."
 
-### 0:53 — Students Work in Breakout Rooms (7 min)
+### 0:53 — Students Continue, You Monitor Docs (7 min)
 
-Rotate through rooms again. Identify 1-2 strong submissions for the debrief demo.
+**Instructor** continues walking the room. **You** continue monitoring Google Docs.
 
-**Tip**: Peek at the shared Google Docs to find the best work — you can check without entering the room.
+**DM the instructor**: "Pair 3 has great factors but no red flags yet" or "Pair 7's work is strong — let's use theirs in the debrief."
 
 ### 1:00 — Micro-Discussion #2 (3 min)
 
-**DO**: Close breakout rooms again.
+**Instructor** pauses the room again.
 
 **Say**:
 > "Second check-in. Who made a judgment call the AI couldn't make for them? What was it?"
 
-Take 2-3 answers.
+**Instructor** calls on 2-3 students.
 
 > "What's the hardest thing to turn into a checklist?"
 
@@ -286,13 +285,11 @@ Take 1-2 answers. This usually surfaces great insights about the limits of codif
 
 > "That tension — between what can be checked off and what requires judgment — that's the human-AI boundary. Capture it. Add a note in your skill that says 'Requires attorney judgment.'"
 
-**DO**: Re-open breakout rooms for the final stretch.
+**Instructor**: "Last five minutes — wrap up your sections."
 
 ### 1:03 — Final Writing (5 min)
 
-**Say** (broadcast to all rooms): "Five more minutes. Wrap up your sections."
-
-Peek at Google Docs to pick your 1-2 best examples for the debrief demo.
+**You**: Finalize which 1-2 Google Docs you'll pull up for the debrief. Copy the best sections into your Claude session so you're ready to test immediately.
 
 ### 1:08 — Pencils Down (2 min buffer)
 
@@ -346,21 +343,28 @@ Use for:
 
 ## Emergency Procedures
 
-### If Claude is down or internet fails
-- Switch to doc-only mode: students still write their skill sections in Google Docs
+### If your Zoom drops or internet fails
+- **Instructor takes over** — they have the materials, they know the flow
+- Instructor can run Phase 5 (exercise) entirely in-person without you
+- You rejoin when connection recovers; instructor fills you in via DM
+- If you can't rejoin, instructor runs the debrief: picks best student sections and evaluates them for legal accuracy (skip the live AI test — promise to share results later)
+- **This is why the co-pilot model matters** — the session doesn't die if one person drops
+
+### If Claude is down (but your Zoom is fine)
 - Walk through the `class-action-triage` skill output using a pre-saved screenshot (share screen)
-- Focus on the STRUCTURE of skills rather than live testing
+- Students still write their skill sections in Google Docs — the exercise doesn't require Claude
 - Have instructor evaluate student sections for legal accuracy instead of AI testing
+- Promise to test and share results after class
+
+### If the room mic is bad and you can't hear students
+- **Instructor becomes your relay**: repeats student answers before you type them
+- This is a bit slower but actually works — it forces the instructor to validate each answer
+- For the exercise: rely entirely on Google Docs for monitoring. Drop comments in docs instead of verbal feedback.
 
 ### If students are stuck during the exercise
-- Broadcast a hint to all breakout rooms: "Look at how `class-action-triage` classifies. Same structure, different content."
-- Drop into stuck rooms and give a starter: "What's the FIRST thing a court looks at in a fairness hearing?"
-- Merge a stuck pair's room with a pair that's done — peer help
-
-### If Zoom breakout rooms don't work
-- Have students work in the main room with their assigned partner via DM or a shared Google Doc
-- Use Zoom chat as the primary interaction channel
-- Less ideal but still functional
+- Ask instructor via DM to nudge specific pairs ("Pair 4 has a blank doc — can you check on them?")
+- Drop a hint as a comment in their Google Doc: "Start here — what's the FIRST thing a court looks at in a fairness hearing?"
+- Instructor can pair a stuck duo with one that's done
 
 ### If the instructor pushback goes too far in Phase 3/4
 - That's actually good — it models real expert skepticism
@@ -371,10 +375,10 @@ Use for:
 - Phase 4 (We Build Together) is non-negotiable — it's the design's core
 - Phase 5 can compress to 20 min if needed (skip one micro-discussion)
 
-### Zoom-specific issues
-- **Dead silence when you ask a question**: Use chat as a lower-friction channel. Say "Drop your answer in chat" — students are more likely to type than unmute.
-- **Students not engaging in breakout rooms**: Peek at their Google Docs. If blank after 5 min, drop in and give a nudge.
-- **Audio/video issues**: Have a backup plan to communicate via chat. Keep the exercise doc link pinned in chat.
+### Hybrid-specific issues
+- **Students talking to each other, not to the screen**: That's fine during the exercise. For Phase 4, the instructor directs: "Tell [your name] what you think — they're typing it live."
+- **Low energy directed at the screen**: Instructor is your energy proxy. If the room is flat, have the instructor call on specific students by name.
+- **Audio delay/echo**: Ask instructor to mute the room laptop mic when THEY are speaking near it, unmute when students are speaking. Or use a directional mic pointed at the class.
 
 ---
 

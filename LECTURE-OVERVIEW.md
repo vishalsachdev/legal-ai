@@ -5,10 +5,10 @@
 
 ## Overview
 
-**Audience**: Law students
-**Delivery**: Zoom (remote)
-**Instructor**: Course professor (law expert) — your co-pilot for the session
-**Guest Lecturer**: AI/Claude expert (not a lawyer)
+**Audience**: Law students (in-person classroom)
+**Delivery**: Hybrid — guest lecturer remote via Zoom, projected on classroom screen. Instructor and students are in-person.
+**Instructor**: Course professor (law expert) — your co-pilot AND your body in the room
+**Guest Lecturer**: AI/Claude expert (not a lawyer) — remote via Zoom
 **Core Message**: AI is powerful but dumb without YOUR legal expertise. Skills are written in plain English — only you can build them.
 
 ### Learning Objectives
@@ -28,7 +28,9 @@ You are NOT the expert teaching students. You are the AI expert who NEEDS their 
 **Your opening frame**:
 > "I know how AI works. I don't know law. I can build the tool, but only YOU know what goes inside it. Today we're going to prove that your legal knowledge is the scarce ingredient — the thing AI can't generate on its own."
 
-**The instructor** is your co-pilot: the law expert who validates student contributions, adds nuance, and pushes back when the AI oversimplifies. Brief the instructor beforehand on this role (see SETUP-CHECKLIST.md).
+**The hybrid setup reinforces this**: You're the remote tech person on the screen. The instructor and students are the law experts in the room. The physical separation makes the division visceral — you're literally the AI side, they're literally the human side.
+
+**The instructor** is your co-pilot AND your body in the room: the law expert who validates student contributions, facilitates in-room discussion, walks between pairs during the exercise, and relays energy between you and the class. Brief the instructor beforehand on this expanded role (see SETUP-CHECKLIST.md).
 
 ---
 
@@ -122,19 +124,24 @@ Show the THREE patterns (30 seconds each, don't belabor):
 
 **Why this task**: It's constrained enough to start immediately, legal enough to require real knowledge, and produces a testable artifact. Students can reference Rule 23(e) and the fairness hearing framework they've studied.
 
-**How it works (Zoom)**:
-- Students work in **breakout rooms** (pairs), writing in a shared Google Doc per pair
-- Share a Google Doc template link in chat before sending them to breakouts
-- You and instructor **rotate through breakout rooms** during the exercise (2-3 min per room)
-- Law questions go to the instructor; skill-structure questions go to you
-- Students can also post questions in Zoom chat — instructor monitors chat while you rotate rooms
+**How it works (Hybrid)**:
+- Students work **in-person in pairs** at their desks, writing in a shared Google Doc (one per pair)
+- Instructor projects your Zoom on the classroom screen throughout
+- Instructor distributes the Google Doc link (via projector, board, or LMS) before the exercise starts
+- **Instructor walks the room** answering law questions and coaching pairs face-to-face
+- **You monitor the Google Docs remotely** — you can see all pairs' progress in real-time without being in the room
+- If a pair needs you specifically, the instructor can bring their laptop to the front camera, or you can comment directly in their Google Doc
 
 **Micro-discussions woven in** (do NOT save these for the end):
 
-- **At 10 minutes** — Bring everyone back to main room: "Who's stuck on what factors to include? Who found an edge case?" (2-3 min discussion)
-- **At 20 minutes** — Bring everyone back: "Who made a judgment call the AI couldn't make for them? What was it?" (2-3 min discussion)
+- **At 10 minutes** — Instructor pauses the room: "Who's stuck on what factors?" You listen via room mic, react from screen. Instructor facilitates the in-room conversation, you add your perspective.
+- **At 20 minutes** — Same pattern: "Who made a judgment call?" Instructor calls on students, you respond from screen.
 
-**Instructor role during exercise**: Co-host on Zoom. Rotate through breakout rooms you're not in. Monitor chat for questions. When students ask "should I include X?" — that's the instructor's moment.
+**Role split during exercise**:
+| Who | Does What |
+|-----|-----------|
+| **Instructor (in room)** | Walks between pairs, answers law questions, coaches face-to-face, facilitates micro-discussions, picks best submissions for debrief |
+| **You (on screen)** | Monitor all Google Docs remotely, drop comments/suggestions in docs, flag great work to the instructor via text/DM, prepare for debrief testing |
 
 ### Phase 6: Debrief + What Now (10 min)
 
@@ -227,17 +234,23 @@ If time allows:
 - Review the `class-action-certification` skill (you'll validate student contributions during Phase 4)
 - Prepare 1-2 "what students usually get wrong" points about class definitions and settlement fairness
 
-### During the Lecture (Zoom)
+### During the Lecture (Hybrid — You're in the Room)
 
-| Phase | Your Role |
-|-------|-----------|
-| **Phase 1** | Camera on, react visibly. You're a participant today (builds solidarity). |
-| **Phase 3** | Unmute and react to demo output: "That's reasonable, but I'd add..." |
-| **Phase 4** | Validate student answers in real-time. Add nuance. Push back on oversimplifications. |
-| **Phase 5** | Rotate through breakout rooms (opposite set from guest lecturer). Monitor Zoom chat for questions. |
-| **Phase 6** | Evaluate student sections for legal accuracy. Assign the follow-up. |
+The instructor's role is bigger in this setup. You're the in-room presence while the guest lecturer is on screen.
 
-**Zoom logistics**: You must be a **co-host** so you can create/manage breakout rooms and rotate freely.
+| Phase | Instructor Role (in room) | Guest Lecturer Role (on screen) |
+|-------|---------------------------|--------------------------------|
+| **Phase 1** | Sit with students. React naturally. | Presents from Zoom, shares screen. |
+| **Phase 3** | Stand up and react to demo: "That's reasonable, but I'd add..." | Runs the demo, shares output. |
+| **Phase 4** | Facilitate calling on students. Repeat answers if room mic is weak. Add your expertise. | Types student answers into the skill live. Runs the test. |
+| **Phase 5** | Walk the room. Coach pairs face-to-face. Pick best submissions. | Monitor Google Docs remotely. Drop comments in docs. Prep for debrief. |
+| **Phase 6** | Call on students to present. Evaluate for legal accuracy. Assign follow-up. | Test student work live on screen. React to output. |
+
+**Key logistics**:
+- Room needs a **decent microphone** (omnidirectional or ceiling mic) so the guest lecturer can hear students, not just you
+- Room needs a **camera** pointing at the class (even a laptop webcam at the podium works)
+- **Projector/screen** shows the Zoom call — guest lecturer's face + their screen share
+- You and the guest lecturer should have a **private text channel** (iMessage, Slack, or Zoom DM) for coordination during the session ("Pair 3 has great work — use theirs for the debrief")
 
 ### After the Lecture
 - Assign the follow-up exercise (refine → test → reflect)
