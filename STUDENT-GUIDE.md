@@ -81,19 +81,30 @@ Formulas, worksheets, and sensitivity analysis.
 
 ---
 
-## Today's Exercise: Settlement Fairness Analysis
+## Today's Exercise: Rule 23(a) Allegations for Valenzuela v. LMI
 
-You'll add a section to the `case-valuation` skill. Your section helps an AI evaluate whether a proposed class action settlement is fair to class members.
+You'll build a skill section that helps an AI draft Rule 23(a) class action allegations — using the Valenzuela case you're already working on.
 
-### What You Need to Create:
+### How It Works
 
-1. **3-5 factors** a court considers when approving settlements (Rule 23(e))
-2. **A checklist** of red flags that suggest an unfair settlement
-3. **A GREEN/YELLOW/RED classification** for settlement fairness
+The room is split into **4 zones**. Each zone tackles ONE Rule 23(a) prerequisite:
 
-### The Template
+| Zone | Prerequisite | Your Question |
+|------|-------------|---------------|
+| **Zone 1** | Numerosity | Are the members so numerous that joinder is impracticable? |
+| **Zone 2** | Commonality | Are there common questions of law or fact? |
+| **Zone 3** | Typicality | Are the named plaintiff's claims typical of the class? |
+| **Zone 4** | Adequacy | Will the representative fairly protect the class? |
 
-See the separate exercise handout (`exercises/student-exercise.md`) for the full template with hints.
+### What You Need to Create (in groups of 3):
+
+1. **Allegations guidance**: What specific facts should the AI allege for your prerequisite?
+2. **Strength/weakness checklist**: GREEN/YELLOW/RED indicators
+3. **Valenzuela-specific analysis**: How does this case score?
+
+### The Payoff
+
+At the end, the best section from each zone gets assembled into one complete Rule 23(a) skill and tested live on the Valenzuela facts. Your work becomes a working tool — one you can use for your complaint assignment.
 
 ### Quick Reference: How GREEN/YELLOW/RED Works
 
@@ -101,14 +112,13 @@ Look at how the triage skill classifies cases:
 
 | Level | Meaning | Action |
 |-------|---------|--------|
-| **GREEN** | All criteria clearly met | Proceed with confidence |
-| **YELLOW** | Some concerns, potentially addressable | Investigate further |
-| **RED** | Fundamental problems | Object or reject |
+| **GREEN** | Prerequisite clearly satisfied | Allege with confidence |
+| **YELLOW** | Some concerns, potentially addressable | Allege but flag risks |
+| **RED** | Fundamental problems | May need to rethink the class |
 
-Apply the same logic to settlements:
-- **GREEN**: Settlement clearly benefits the class
-- **YELLOW**: Some concerns that may be addressable with modifications
-- **RED**: Settlement primarily benefits lawyers or the defendant
+### The Template
+
+See the separate exercise handout (`exercises/student-exercise.md`) for the full template with hints for each zone.
 
 ---
 

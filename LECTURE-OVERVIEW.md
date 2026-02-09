@@ -5,11 +5,12 @@
 
 ## Overview
 
-**Audience**: Law students (in-person classroom)
+**Audience**: 60 law students (in-person classroom)
 **Delivery**: Hybrid — guest lecturer remote via Zoom, projected on classroom screen. Instructor and students are in-person.
 **Instructor**: Course professor (law expert) — your co-pilot AND your body in the room
 **Guest Lecturer**: AI/Claude expert (not a lawyer) — remote via Zoom
 **Core Message**: AI is powerful but dumb without YOUR legal expertise. Skills are written in plain English — only you can build them.
+**Case**: *Valenzuela v. Lakefront Mobility, Inc.* — students are currently drafting class action complaints for this AI hiring discrimination case.
 
 ### Learning Objectives
 
@@ -17,7 +18,7 @@ By the end, students will:
 1. Understand that AI agents need domain expertise to be useful
 2. Recognize the structure of effective legal AI skills
 3. Experience building a skill collaboratively (and see their input change AI output)
-4. Create their own skill section for class action certification analysis
+4. Create their own Rule 23(a) allegations guidance for the Valenzuela case — directly useful for their current assignment
 
 ---
 
@@ -30,146 +31,145 @@ You are NOT the expert teaching students. You are the AI expert who NEEDS their 
 
 **The hybrid setup reinforces this**: You're the remote tech person on the screen. The instructor and students are the law experts in the room. The physical separation makes the division visceral — you're literally the AI side, they're literally the human side.
 
-**The instructor** is your co-pilot AND your body in the room: the law expert who validates student contributions, facilitates in-room discussion, walks between pairs during the exercise, and relays energy between you and the class. Brief the instructor beforehand on this expanded role (see SETUP-CHECKLIST.md).
+**The instructor** is your co-pilot AND your body in the room: the law expert who validates student contributions, facilitates in-room discussion, walks between groups during the exercise, and relays energy between you and the class. Brief the instructor beforehand on this expanded role (see SETUP-CHECKLIST.md).
+
+**The meta-irony**: The Valenzuela case is about AI bias in hiring (TalentSift IQ). Students are using AI (Claude + skills) to draft the complaint. Acknowledge this tension once:
+> "You're using AI to build a tool to sue a company for using AI badly. That's the point — AI is just a tool. The question is whether the humans using it apply judgment. TalentSift didn't. You are."
 
 ---
 
-## Revised Lecture Flow (90 minutes)
+## Revised Lecture Flow (60 minutes)
 
-### Phase 1: The Problem (10 min)
+### Phase 1+2: The Problem + Skills (8 min)
 
-**Point**: General AI is powerful but lacks specialized legal knowledge.
+**Point**: General AI is powerful but lacks specialized legal knowledge. Skills fix that.
 
 **Opening** (set the frame):
 > "I know AI. I don't know law. Today I need YOUR expertise to build something useful."
 
-AI doesn't have:
-- Detailed procedural frameworks (Rule 23)
-- Practice-specific checklists
-- Firm playbooks
-- Nuanced judgment from experience
+**Quick proof**: Show Claude answering a generic class action question about the Valenzuela facts (decent but shallow). Then show the SAME question with the `class-action-triage` skill loaded (structured, thorough, actionable). The difference is the skill — which a lawyer wrote in plain English.
 
-**Analogy**: AI is like a brilliant law graduate on day one — smart but needs onboarding. Skills are the onboarding documents.
-
-**Quick proof**: Show Claude answering a generic class action question (decent but shallow). Then show the SAME question with the `class-action-triage` skill loaded (structured, thorough, actionable). The difference is the skill — which a lawyer wrote in plain English.
-
-### Phase 2: The Solution — Skills (10 min)
-
-**Point**: Skills are structured cheat sheets for AI. No code required.
-
-Show ONE skill anatomy — `nda-triage`:
+**Skill anatomy** (2 min, fast): Show ONE skill — `nda-triage`:
 - Header: name + when to trigger
 - Body: checklists, decision rules, output template
 - **Key insight**: "This is simpler than a legal memo. If you can write a memo, you can write a skill."
 
-Show the THREE patterns (30 seconds each, don't belabor):
+**Three patterns** (30 seconds each):
 1. **Triage** (GREEN/YELLOW/RED) → `nda-triage`, `class-action-triage`
 2. **Analysis** (deep evaluation) → `class-action-certification`
 3. **Calculation** (formulas + worksheets) → `case-valuation`
 
 **Transition**: "You've seen what skills look like. Now let's see one work."
 
-### Phase 3: Live Demo (10 min)
+### Phase 3: Live Demo (7 min)
 
-**Point**: Show a skill in action. Fast, concrete, impressive.
+**Point**: Show a skill in action with the case students are working on.
 
 1. Load `class-action-triage` skill
-2. Give the sample case:
-   > "A pharma company sold 2 million units of contaminated blood pressure medication across all 50 states. Some patients suffered liver damage, but severity varies by individual exposure."
+2. Run the Valenzuela case facts through it:
+   > "Marina Valenzuela, 55, applied for VP of Business Transformation at Lakefront Mobility. LMI uses an AI screening tool called TalentSift IQ that auto-rejects candidates scoring below 70. Marina was rejected within 24 hours. Data shows auto-rejection rates of 78% for women over 40 vs. 49% for men under 40. 31,500 applicants screened in Q1 2025 alone."
 3. Show the structured output — systematic framework, GREEN/YELLOW/RED per factor
 4. Point out: "This structure, these factors, these decision rules — a lawyer wrote all of that. The AI just applied it consistently."
 
 **Instructor moment**: Ask the instructor to react — "Is this analysis reasonable? What would you add?" This models the human-in-the-loop relationship.
 
-### Phase 4: We Build Together (10 min) ★ KEY PHASE
+### Phase 4: We Build Together — Valenzuela Class Definition (10 min) ★ KEY PHASE
 
-**Point**: Students experience their expertise directly improving AI output.
+**Point**: Students experience their expertise directly improving AI output, using the case they're already working on.
 
-**Setup**: Display the `class-action-certification` skill on screen. Point to the "Class Definition Recommendation" line in the output template — it says `[Proposed class definition]` but there's NO guidance on HOW to draft one.
+**Setup**: Display the `class-action-certification` skill on screen. Point to the "Class Definition Recommendation" line — it says `[Proposed class definition]` but there's NO guidance on HOW to draft one.
 
-> "This skill can analyze certification factors, but it can't draft a class definition. It doesn't know how. YOU do. Let's fix that together."
+> "This skill can analyze certification factors, but it can't draft a class definition. It doesn't know how. YOU do — you're literally drafting one for your assignment right now. Let's fix this skill together."
 
 **Facilitation script**:
 
-1. **Ask the class**: "What makes a good class definition? What elements does it need?"
-   - Collect 3-4 answers (e.g., temporal bounds, geographic scope, injury type, objective criteria)
-   - Write them into a new `## Class Definition Drafting` section in real-time
+1. **"Who's in the Valenzuela class?"**
+   - All applicants? Only those auto-rejected? Only women over 40?
+   - Collect answers — type them on screen in real-time
 
-2. **Ask the instructor**: "What's the most common mistake in class definitions?"
-   - Add their answer as a "Common Pitfalls" subsection
+2. **"What's the temporal scope?"**
+   - Since TalentSift was implemented in late 2024? Since Q1 2025 (when they have data)?
+   - When does it end?
 
-3. **Ask a student**: "Give me a RED FLAG — something that should NEVER be in a class definition."
-   - Add it to a red flags checklist
+3. **"Do you need subclasses?"**
+   - One for age discrimination, one for sex discrimination?
+   - Or one unified class with both claims?
 
-4. **Run the pharma case again** with the new section added
+4. **Ask the instructor**: "Would this definition survive a motion to dismiss?"
+   - Add their answer as a refinement
+
+5. **Run the Valenzuela facts again** with the new class definition section added
    - Show the output now includes a drafted class definition
-   - "YOUR knowledge just made this tool smarter. That took 5 minutes."
+   - "YOUR knowledge just made this tool smarter. That took 10 minutes."
 
-**The aha moment**: Students see their verbal expertise become a working tool component in real-time.
+**The aha moment**: Students see their verbal expertise become a working tool component — for the exact case they're writing about.
 
-### Phase 5: You Build — Constrained Exercise (30 min)
+### Phase 5: You Build — 4-Zone Rule 23(a) Exercise (20 min)
 
-**Point**: Students build their own skill section with clear scope and deliverable.
+**Point**: Each zone tackles ONE Rule 23(a) prerequisite. Groups of 3 produce allegations guidance the AI can use.
 
-**THE TASK** (one task, clear deliverable):
+**Room layout**: Split into 4 zones (~15 students each, 5 groups of 3):
 
-> Add a **"Settlement Fairness Analysis"** section to the `case-valuation` skill. The section should help an AI evaluate whether a proposed class action settlement is fair to class members.
->
-> Your section needs:
-> 1. **3-5 factors** a court considers when approving settlements
-> 2. **A checklist** of red flags that suggest an unfair settlement
-> 3. **A GREEN/YELLOW/RED classification** for settlement fairness
->
-> Use the template in your Student Guide. Work in pairs.
+| Zone | Prerequisite | Their Task |
+|------|-------------|------------|
+| **Zone 1** (left) | Numerosity | What facts to allege, what makes numerosity strong/weak for Valenzuela |
+| **Zone 2** (center-left) | Commonality | Common questions of law/fact. Post-*Wal-Mart v. Dukes* analysis |
+| **Zone 3** (center-right) | Typicality | Is Marina typical? What defenses could undercut this? |
+| **Zone 4** (right) | Adequacy | Representative and counsel adequacy for this case |
 
-**Why this task**: It's constrained enough to start immediately, legal enough to require real knowledge, and produces a testable artifact. Students can reference Rule 23(e) and the fairness hearing framework they've studied.
+Each group produces:
+1. **Allegations guidance**: What specific facts should the AI allege for this prerequisite?
+2. **Strength/weakness checklist**: GREEN/YELLOW/RED indicators
+3. **Valenzuela-specific analysis**: How does this case score?
 
-**How it works (Hybrid)**:
-- Students work **in-person in pairs** at their desks, writing in a shared Google Doc (one per pair)
-- Instructor projects your Zoom on the classroom screen throughout
-- Instructor distributes the Google Doc link (via projector, board, or LMS) before the exercise starts
-- **Instructor walks the room** answering law questions and coaching pairs face-to-face
-- **You monitor the Google Docs remotely** — you can see all pairs' progress in real-time without being in the room
-- If a pair needs you specifically, the instructor can bring their laptop to the front camera, or you can comment directly in their Google Doc
+**How it works**:
+- Students work **in-person in groups of 3** at their desks, writing in a shared Google Doc (one section per zone, ~5 group slots per section)
+- Instructor assigns zones by seating location (left side = Zone 1, etc.)
+- **Instructor walks the room** answering law questions and coaching groups
+- **You monitor the Google Doc remotely** — see all groups' progress in real-time
+- If a group needs you specifically, you comment directly in their Google Doc section
 
-**Micro-discussions woven in** (do NOT save these for the end):
+**Micro-discussion at 10 minutes** — Instructor pauses the room:
+> "Quick check: who's finding their prerequisite easy to allege? Who's finding it hard?"
 
-- **At 10 minutes** — Instructor pauses the room: "Who's stuck on what factors?" You listen via room mic, react from screen. Instructor facilitates the in-room conversation, you add your perspective.
-- **At 20 minutes** — Same pattern: "Who made a judgment call?" Instructor calls on students, you respond from screen.
+Take 2-3 answers. This surfaces interesting differences between the four prerequisites.
 
 **Role split during exercise**:
 | Who | Does What |
 |-----|-----------|
-| **Instructor (in room)** | Walks between pairs, answers law questions, coaches face-to-face, facilitates micro-discussions, picks best submissions for debrief |
-| **You (on screen)** | Monitor all Google Docs remotely, drop comments/suggestions in docs, flag great work to the instructor via text/DM, prepare for debrief testing |
+| **Instructor (in room)** | Walk between groups, answer law questions, coach face-to-face, facilitate micro-discussion, identify best submissions per zone |
+| **You (on screen)** | Monitor all Google Doc sections, drop comments/suggestions, flag great work to instructor via DM, prepare for assembly debrief |
 
-### Phase 6: Debrief + What Now (10 min)
+### Phase 6: Assembly Debrief (8 min)
 
-**Point**: Consolidate learning. Give one concrete next step.
+**Point**: Assemble the four zone outputs into one complete Rule 23(a) skill and test it live.
 
-1. **Test 1-2 student sections live** (pick the best ones during the exercise)
-   - Run the pharma case with their settlement fairness section added
-   - Show the output. Ask the class: "Does this analysis hold up?"
+1. **Pick the best submission from each zone** (identified during exercise via Google Doc monitoring)
+2. **Paste all 4 into the certification skill** — one section per prerequisite
+3. **Run the Valenzuela case**: "Draft the Rule 23(a) class action allegations for Valenzuela v. LMI"
+4. **Show the structured output** — each prerequisite addressed with the class's own framework
 
-2. **Reflection** (quick round):
-   - "What surprised you about building this?"
-   - "Where did you have to make a judgment call?"
-   - "What would you build next?"
+**The money line**:
+> "The class just built this. 60 people, 20 minutes, and the AI now has a Rule 23(a) playbook for your case. One section from each zone — numerosity, commonality, typicality, adequacy. That's the power of encoding expertise."
 
-3. **The takeaway**:
-   > "Every legal framework in your head — every checklist you'll develop in practice — can become a skill. The AI handles volume and consistency. You provide the judgment it can't generate. That's the division of labor."
+**Quick reflection** (point to 2-3 students):
+> "What surprised you?"
+> "Where did your group make a judgment call?"
 
-4. **One concrete next step** (for the instructor to assign):
-   - Take the skill section you built today → refine it → test with 3 different scenarios → submit with a 1-paragraph reflection on what the AI got right and wrong.
+**The takeaway**:
+> "Every legal framework in your head — every checklist you'll develop in practice — can become a skill. The AI handles volume and consistency. YOU provide the judgment it can't generate. That's the division of labor."
 
-### Buffer (10 min)
+### Buffer (7 min)
 
-**Purpose**: Q&A, setup overflow, or extend the exercise if it's going well.
+**Purpose**: Q&A, overflow, or extend the debrief if it's going well.
 
 If time allows:
 - Show how skills compose — triage feeds into certification feeds into valuation
-- Take a student's completed section and show it working live
-- Open discussion: "What legal tasks would benefit most from this approach?"
+- Open discussion: "What would you build next for your assignment?"
+- Acknowledge the meta-irony: using AI to sue over AI
+
+**If someone asks "Will AI replace lawyers?"**:
+> "No. But lawyers who know how to work with AI will replace lawyers who don't. What you built today — encoding legal expertise into tools — that's a skill most practicing lawyers don't have yet."
 
 ---
 
@@ -177,14 +177,13 @@ If time allows:
 
 | Phase | Time | What Happens |
 |-------|------|-------------|
-| **1. The Problem** | 10 min | Frame: "I need YOUR expertise" + before/after demo |
-| **2. The Solution** | 10 min | One skill anatomy + three patterns (quick) |
-| **3. Live Demo** | 10 min | Triage skill on pharma case |
-| **4. We Build Together** | 10 min | Class adds class-definition section collaboratively |
-| **5. You Build** | 30 min | Pairs build settlement fairness section (2 micro-discussions) |
-| **6. Debrief** | 10 min | Test student work live + takeaway + next step |
-| **Buffer** | 10 min | Q&A / overflow |
-| **Total** | **90 min** | |
+| **1+2. Problem + Skills** | 8 min | Combined. Before/after demo with Valenzuela. Quick skill anatomy. |
+| **3. Live Demo** | 7 min | Triage skill on Valenzuela case. Instructor reacts. |
+| **4. We Build Together** | 10 min | Class drafts Valenzuela class definition collaboratively. |
+| **5. You Build (4 zones)** | 20 min | Groups of 3, each zone tackles one Rule 23(a) prerequisite. 1 micro-discussion at 10 min. |
+| **6. Assembly Debrief** | 8 min | Pick best section from each zone. Assemble into complete skill. Test live. |
+| **Buffer** | 7 min | Q&A / overflow |
+| **Total** | **60 min** | |
 
 ---
 
@@ -201,8 +200,9 @@ If time allows:
 
 | File | Purpose |
 |------|---------|
-| `exercises/we-build-together.md` | Template for Phase 4 collaborative build |
-| `exercises/student-exercise.md` | The constrained exercise with template and hints |
+| `exercises/we-build-together.md` | Template for Phase 4 collaborative build (Valenzuela class definition) |
+| `exercises/student-exercise.md` | The 4-zone Rule 23(a) exercise with templates and hints |
+| `exercises/valenzuela-v-lmi-fact-pattern.md` | Case fact pattern (students already have this for their assignment) |
 
 ### Example Skills (Pre-Built)
 
@@ -232,7 +232,8 @@ If time allows:
 ### Before the Lecture
 - Read SETUP-CHECKLIST.md
 - Review the `class-action-certification` skill (you'll validate student contributions during Phase 4)
-- Prepare 1-2 "what students usually get wrong" points about class definitions and settlement fairness
+- Review the Valenzuela fact pattern — students are already working on this case
+- Prepare 1-2 "what students usually get wrong" points about class definitions and Rule 23(a)
 
 ### During the Lecture (Hybrid — You're in the Room)
 
@@ -240,21 +241,23 @@ The instructor's role is bigger in this setup. You're the in-room presence while
 
 | Phase | Instructor Role (in room) | Guest Lecturer Role (on screen) |
 |-------|---------------------------|--------------------------------|
-| **Phase 1** | Sit with students. React naturally. | Presents from Zoom, shares screen. |
-| **Phase 3** | Stand up and react to demo: "That's reasonable, but I'd add..." | Runs the demo, shares output. |
-| **Phase 4** | Facilitate calling on students. Repeat answers if room mic is weak. Add your expertise. | Types student answers into the skill live. Runs the test. |
-| **Phase 5** | Walk the room. Coach pairs face-to-face. Pick best submissions. | Monitor Google Docs remotely. Drop comments in docs. Prep for debrief. |
-| **Phase 6** | Call on students to present. Evaluate for legal accuracy. Assign follow-up. | Test student work live on screen. React to output. |
+| **Phase 1+2** | Sit with students. React naturally. | Presents from Zoom, shares screen. |
+| **Phase 3** | Stand up and react to demo: "That's reasonable, but I'd add..." | Runs the Valenzuela demo, shares output. |
+| **Phase 4** | Facilitate calling on students. Repeat answers if room mic is weak. Add your expertise. Validate the class definition. | Types student answers into the skill live. Runs the test. |
+| **Phase 5** | **Assign zones by seating.** Walk the room coaching groups. Pick best submission per zone. | Monitor Google Doc remotely. Drop comments. Flag great work via DM. Prep for debrief. |
+| **Phase 6** | Call on students. Evaluate assembled skill for legal accuracy. | Assemble the 4 sections. Test live. React to output. |
 
 **Key logistics**:
 - Room needs a **decent microphone** (omnidirectional or ceiling mic) so the guest lecturer can hear students, not just you
 - Room needs a **camera** pointing at the class (even a laptop webcam at the podium works)
 - **Projector/screen** shows the Zoom call — guest lecturer's face + their screen share
-- You and the guest lecturer should have a **private text channel** (iMessage, Slack, or Zoom DM) for coordination during the session ("Pair 3 has great work — use theirs for the debrief")
+- You and the guest lecturer should have a **private text channel** (iMessage, Slack, or Zoom DM) for coordination during the session
+- **Zone assignment**: Divide the room into 4 zones by seating (left, center-left, center-right, right). Each zone gets one Rule 23(a) prerequisite.
 
 ### After the Lecture
-- Assign the follow-up exercise (refine → test → reflect)
+- Students can use the assembled Rule 23(a) skill to help with their Valenzuela complaint assignment
 - Optionally: collect the best student sections into a "class-built skill" and share it back
+- The exercise output is directly useful for their current drafting work
 
 ---
 
@@ -286,31 +289,27 @@ The instructor's role is bigger in this setup. You're the in-room presence while
 
 ---
 
-## Discussion Prompts (Use During Exercise, Not After)
+## Discussion Prompts
 
 ### At 10-Minute Mark (During Exercise)
-- "Who's stuck? What factor are you debating?"
+- "Which prerequisite feels easiest to allege for Valenzuela? Which is hardest?"
 - "Did anyone find something the AI would get wrong without your guidance?"
-
-### At 20-Minute Mark (During Exercise)
-- "Who made a judgment call? What was it?"
-- "What's the hardest thing to express as a checklist?"
 
 ### During Debrief
 - "What legal tasks from your other courses would benefit from this?"
 - "What's dangerous about over-relying on AI for this kind of analysis?"
-- "What expertise would you encode before leaving a job?"
+- "How does this change how you think about your Valenzuela complaint?"
 
 ---
 
 ## Homework Options (For Instructor to Assign)
 
 ### Primary (Recommended)
-Take the settlement fairness section you built today:
-1. Refine based on class discussion
-2. Test with 3 different scenarios (vary the facts)
+Use the class-built Rule 23(a) skill to assist with your Valenzuela complaint:
+1. Run your draft class allegations through the assembled skill
+2. Refine based on what the AI catches vs. misses
 3. Write 1 paragraph: What did the AI get right? What did it miss?
-4. Submit the skill section + reflection
+4. Submit the complaint draft + reflection
 
 ### Alternative: Build a New Skill
 Create a complete skill for a different legal domain:
@@ -325,6 +324,7 @@ Must include: header, framework, checklist, classification, output template, one
 - How AI skills might change class action practice
 - What can and can't be encoded
 - Ethical considerations for AI-assisted legal analysis
+- The irony of using AI to litigate AI bias claims
 
 ---
 
@@ -338,8 +338,9 @@ legal-ai/
 ├── SETUP-CHECKLIST.md           ← Pre-flight checklist
 │
 ├── exercises/
-│   ├── we-build-together.md     ← Phase 4 collaborative template
-│   └── student-exercise.md      ← Phase 5 constrained exercise
+│   ├── we-build-together.md     ← Phase 4 collaborative template (Valenzuela class definition)
+│   ├── student-exercise.md      ← Phase 5: 4-zone Rule 23(a) exercise
+│   └── valenzuela-v-lmi-fact-pattern.md  ← Case fact pattern
 │
 ├── example-skills/
 │   ├── class-action-certification/

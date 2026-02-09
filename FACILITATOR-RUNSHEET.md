@@ -1,7 +1,7 @@
 # Facilitator Runsheet
 ## Minute-by-Minute Guide for Guest Lecturer
 
-Print this. Keep it on the podium. It's your safety net.
+Print this. Keep it next to you. It's your safety net.
 
 ---
 
@@ -15,6 +15,7 @@ The projector shows your Zoom (your face + screen share). Room has mic + camera 
 - [ ] Room mic — so you can hear students, not just the instructor
 - [ ] Camera showing the class — even a laptop webcam at the podium works
 - [ ] Google Doc exercise link ready to share with students (on board, projector, or LMS)
+- [ ] Room divided into **4 zones** by seating (left, center-left, center-right, right) — instructor will assign during Phase 5
 
 ### Your Desktop (at Home/Office)
 - [ ] Claude Code open, `class-action-triage` skill loaded and ready
@@ -24,52 +25,46 @@ The projector shows your Zoom (your face + screen share). Room has mic + camera 
 - [ ] **Share screen on the text editor / Claude output** — font 18pt+ so it reads on the projected screen
 - [ ] **Private text channel with instructor** open (iMessage/Slack/Zoom DM) for coordination
 - [ ] Quick sync with instructor: "You're my law expert AND my body in the room. During the exercise, you walk the room — I'll watch the Google Docs from here."
-- [ ] Test internet — you need stable video + screen share for 90 min
+- [ ] Test internet — you need stable video + screen share for 60 min
+- [ ] **Valenzuela fact pattern** open for quick reference (you'll use these facts throughout)
 
 ---
 
-## PHASE 1: The Problem (0:00 - 0:10)
+## PHASE 1+2: The Problem + Skills (0:00 - 0:08)
 
 ### 0:00 — Opening Frame (2 min)
 
 **Say this** (or your version):
 > "Thanks for having me. Quick confession: I'm not a lawyer. I'm an AI engineer. I know how these systems work under the hood. But I don't know Rule 23. I don't know what makes a class definition hold up in court. YOU do.
 >
-> So today we're going to do something different. I'm going to show you how to take what's in YOUR heads and turn it into a tool that makes AI actually useful for legal work. No coding. Just plain English."
+> So today we're going to do something different. I'm going to show you how to take what's in YOUR heads and turn it into a tool that makes AI actually useful for legal work. No coding. Just plain English.
+>
+> And we're going to use a case you already know — Valenzuela v. Lakefront Mobility."
 
 **Energy**: Confident but genuinely curious. You're asking for their help, not lecturing at them.
 
-### 0:02 — The Gap (3 min)
+### 0:02 — Before/After Demo (3 min)
 
 **Say**:
-> "Right now, if you ask Claude or ChatGPT a class action question, you get... this."
+> "Right now, if you ask Claude about your Valenzuela case, you get... this."
 
 **DO**: Run a generic prompt live:
-> "Should I pursue a class action for a case involving contaminated medication?"
+> "Should Marina Valenzuela pursue a class action against Lakefront Mobility for AI-based hiring discrimination?"
 
 Show the output. It'll be generic, hedge-y, no framework.
 
 **Say**:
-> "It's not wrong. But it's not useful. It's what a first-year associate would say on day one — smart, but no playbook. Now watch what happens when we give it a playbook."
+> "It's not wrong. But it's not useful. Now watch what happens when we give it a playbook."
 
-### 0:05 — The Fix (5 min)
+**DO**: Load `class-action-triage` skill. Run the Valenzuela facts:
+> "Marina Valenzuela, 55, applied for VP of Business Transformation at Lakefront Mobility. LMI uses TalentSift IQ, an AI screening tool that auto-rejects candidates scoring below 70. Marina was rejected within 24 hours. Data shows auto-rejection rates of 78% for women over 40 vs. 49% for men under 40. 31,500 applicants screened in Q1 2025."
 
-**DO**: Load `class-action-triage` skill. Run the SAME case:
-> "A pharma company sold 2 million units of contaminated blood pressure medication across all 50 states. Some patients suffered liver damage, but severity varies by individual exposure."
-
-Show the structured output — 5-factor assessment, GREEN/YELLOW/RED ratings, decision tree, next steps.
+Show the structured output — factor assessment, GREEN/YELLOW/RED ratings.
 
 **Say**:
-> "Same AI. Same question. Totally different output. The difference? Someone wrote a skill — in Markdown, which is basically formatted text — that told the AI HOW to think about class actions. That's what we're building today."
+> "Same AI. Same case. Totally different output. The difference? Someone wrote a skill — in Markdown, which is basically formatted text — that told the AI HOW to think about class actions. That's what we're building today."
 
-**Transition**:
-> "Let me show you what that skill actually looks like. It's simpler than you think."
-
----
-
-## PHASE 2: The Solution — Skills (0:10 - 0:20)
-
-### 0:10 — Anatomy of a Skill (5 min)
+### 0:05 — Quick Skill Anatomy (3 min)
 
 **DO**: Show `nda-triage` SKILL.md on screen.
 
@@ -77,264 +72,233 @@ Show the structured output — 5-factor assessment, GREEN/YELLOW/RED ratings, de
 > "Every skill is a text file with two parts."
 
 Point to the header:
-> "Part one: the header. It tells the AI the skill's name and when to use it. 'Screen incoming NDAs. Use when a new NDA comes in.' That's it."
+> "Part one: the header. It tells the AI the skill's name and when to use it."
 
 Point to the body:
-> "Part two: the expertise. Checklists. Decision rules. Classification criteria. Output templates. Everything a senior attorney would want a junior to know."
+> "Part two: the expertise. Checklists. Decision rules. Classification criteria. Output templates."
 
 **Key line** (pause for this):
 > "This is simpler than a legal memo. If you can write a memo, you can write a skill."
 
-### 0:15 — Three Patterns (5 min, fast)
-
-**Say**:
-> "Skills follow patterns. Three main ones."
-
-Show each briefly (30-60 sec each, just the concept):
-
-1. **Triage**: "Quick decision. GREEN, YELLOW, RED. Like the NDA screener." (Show `nda-triage` classification section)
-2. **Analysis**: "Deep evaluation. Every factor, every checklist." (Show `class-action-certification` Rule 23 framework — just the headings)
-3. **Calculation**: "Numbers and formulas." (Show `case-valuation` damages formula — just the top section)
-
-**Say**:
-> "You don't need to memorize these. The point is: there's a pattern for almost any legal task you do repeatedly."
+**Three patterns** (30 sec each, just name them):
+1. **Triage**: "Quick decision. GREEN, YELLOW, RED."
+2. **Analysis**: "Deep evaluation. Every factor, every checklist."
+3. **Calculation**: "Numbers and formulas."
 
 **Transition**:
-> "You've seen the anatomy. Now let's see one work live — and then we're going to build one together."
+> "You've seen the anatomy. Now let's see one work live on YOUR case."
 
 ---
 
-## PHASE 3: Live Demo (0:20 - 0:30)
+## PHASE 3: Live Demo (0:08 - 0:15)
 
-### 0:20 — Triage in Action (7 min)
+### 0:08 — Triage in Action (5 min)
 
-**DO**: Run the pharma case through `class-action-triage` (if you didn't already in Phase 1, or run a different case):
+**DO**: Run the Valenzuela case through `class-action-triage` (use the full facts this time if you used abbreviated facts above):
 
-Alternative case:
-> "A national fast-food chain has been charging customers a hidden 3% 'service fee' on all mobile app orders for the past two years. Over 5 million orders placed. Fee was buried in the terms of service but not disclosed at checkout."
+> "Marina Valenzuela, age 55, MBA from University of Chicago Booth, 25 years experience. Applied for VP of Business Transformation at Lakefront Mobility, Inc. LMI uses TalentSift IQ, an AI screening tool from TalentSift Solutions. Any candidate scoring below 70 is auto-rejected without human review. Marina was rejected within 24 hours. Statistics from a former recruiter show: 31,500 applicants screened in Q1 2025, 78% auto-rejection rate for women over 40, 82% for all applicants over 55, vs. 49% for men under 40. A male colleague, age 38, with less experience applied for the same role and got an interview."
 
 Show the output. Walk through it:
-> "See how it hits every factor? Scale: 5 million orders, GREEN. Uniformity: same fee to everyone, GREEN. It's applying a framework a lawyer wrote. Consistently. Every time."
+> "See how it hits every factor? Scale: 31,500 applicants, GREEN. Uniformity: same algorithm applied to everyone, GREEN. It's applying a framework a lawyer wrote. Consistently. Every time."
 
-### 0:27 — Instructor React (3 min)
+### 0:13 — Instructor React (2 min)
 
 **Tee up the instructor**:
 > "[Instructor name], you've seen the output. Is this analysis reasonable? What would you add?"
 
 Let the instructor react for 1-2 minutes. They might say:
-- "It missed the arbitration clause issue"
-- "The economics look right but you'd want to check state consumer protection variations"
+- "It should flag the disparate impact theory more prominently"
+- "The ADEA and Title VII claims need separate analysis"
 
 **Say**:
 > "And THAT's the point. [Instructor] just identified something the skill doesn't cover. That's a gap only a lawyer would catch. If we add it to the skill, every future analysis gets better. That's what we're about to do."
 
 **Transition**:
-> "Let's build something together. Right now."
+> "Let's build something together. Right now. Using your case."
 
 ---
 
-## PHASE 4: We Build Together (0:30 - 0:40) ★ KEY PHASE
+## PHASE 4: We Build Together — Valenzuela Class Definition (0:15 - 0:25) ★ KEY PHASE
 
-### 0:30 — Setup (1 min)
+### 0:15 — Setup (1 min)
 
-**DO**: Open the `class-action-certification` SKILL.md in a text editor on screen. Scroll to the output template at the bottom. Point to:
+**DO**: Open the `class-action-certification` SKILL.md in a text editor on screen. Scroll to the output template. Point to:
 ```
 ### CLASS DEFINITION RECOMMENDATION
 [Proposed class definition]
 ```
 
 **Say**:
-> "This skill analyzes all of Rule 23 — numerosity, commonality, typicality, adequacy. But look at this line. When it gets to 'propose a class definition,' there's nothing. No guidance. No checklist. The AI will just wing it. Let's fix that."
+> "This skill analyzes all of Rule 23 — numerosity, commonality, typicality, adequacy. But look at this line. When it gets to 'propose a class definition,' there's nothing. No guidance. The AI will just wing it. And you're literally drafting a class definition for Valenzuela right now in your assignment. Let's fix this skill together."
 
-### 0:31 — Elicit Elements (4 min)
+### 0:16 — "Who's in the Valenzuela class?" (3 min)
 
 **Say**:
-> "What makes a good class definition? What elements does it need? Call them out — [Instructor] will make sure I hear you."
+> "First question: who's in the class? All applicants to LMI? Only those auto-rejected by TalentSift? Only women over 40? Call it out — [Instructor] will make sure I hear you."
 
-**Collect answers from the room** (type them on screen as students call them out). If the room mic is weak, the instructor repeats answers for you:
+**Collect answers from the room** (type them on screen as students call them out). If the room mic is weak, the instructor repeats answers for you.
 
-Expected answers (if they stall, prompt with "What boundaries does a class need?"):
-- Temporal bounds (when did the harm occur?)
-- Geographic scope (where?)
-- Who's included (purchasers? Users? All affected?)
-- Objective criteria (identifiable from records, not subjective)
-- Injury/harm type
-- Relationship to defendant's conduct
+Expected answers (if they stall, prompt with "Think about what Marina has in common with other applicants"):
+- All applicants screened by TalentSift IQ
+- All applicants auto-rejected (score < 70)
+- Women over 40 who were auto-rejected
+- All applicants to director-level and above positions
 
-**Type into the skill as they answer** — they should SEE their words becoming part of the tool:
+**Type into the skill as they answer**:
 
 ```markdown
 ## Class Definition Drafting
 
-### Required Elements
-- [ ] **Temporal scope**: Define start and end dates of class period
-- [ ] **Geographic scope**: Specify jurisdictions
-- [ ] **Class membership criteria**: Objective, verifiable from records
-- [ ] **Injury nexus**: Connect to defendant's specific conduct
-- [ ] **Exclusions**: Carve out parties, related persons, judges
+### Key Questions for Valenzuela
+- [ ] **Who's in?** All applicants screened by TalentSift IQ? Only auto-rejected? Only protected class members?
+- [ ] **Temporal scope**: Since TalentSift was implemented (late 2024)? Only the period with data (Q1 2025)?
+- [ ] **Position scope**: All positions? Or only director/VP-level roles?
+- [ ] **Subclasses needed?**: Age discrimination class (ADEA) vs. sex discrimination class (Title VII)?
 ```
 
-### 0:35 — Instructor Nuance (2 min)
-
-**Tee up**:
-> "[Instructor], what's the most common mistake you see in class definitions?"
-
-Let them answer. Type it in:
-
-```markdown
-### Common Pitfalls
-- Defining class by injury outcome (creates merits question at certification)
-- Too broad: capturing uninjured persons
-- Too narrow: excluding legitimate members
-- [Whatever the instructor says]
-```
-
-### 0:37 — Student Red Flag (1 min)
+### 0:19 — Temporal Scope + Subclasses (3 min)
 
 **Say**:
-> "Give me one RED FLAG. Something that should never be in a class definition."
+> "When does the class start? LMI implemented TalentSift in late 2024. The statistics are from Q1 2025. Marina applied in February 2026. What's the right window?"
 
-Pick a student. Type their answer.
+Take answers. Type them.
 
-```markdown
-### Red Flags
-- [ ] Class defined by subjective criteria ("people who felt misled")
-- [ ] Class requires individual proof of reliance to determine membership
-- [ ] [Student's answer]
-```
+**Say**:
+> "Now the hard question: do you need subclasses? Marina has claims for BOTH age and sex discrimination. A 64-year-old man was also auto-rejected. Do you unify them or separate them?"
 
-### 0:38 — The Payoff (2 min)
+This will generate real debate. Let it run for 90 seconds.
 
-**DO**: Save the updated skill. Run the pharma case again.
+### 0:22 — Instructor Validation (1 min)
+
+**Tee up**:
+> "[Instructor], would this class definition survive a motion to dismiss? What would you tighten?"
+
+Let them answer. Type their refinement.
+
+### 0:23 — The Payoff (2 min)
+
+**DO**: Save the updated skill. Run the Valenzuela facts again.
 
 **Say**:
 > "Same case. Same AI. But now..."
 
-Show the output — it now includes a drafted class definition with temporal bounds, geographic scope, objective criteria.
+Show the output — it now includes a drafted class definition with the temporal bounds, membership criteria, and subclass considerations the students provided.
 
 **Say** (this is the money line):
-> "YOUR knowledge just made this tool smarter. That took eight minutes. And every case this skill touches from now on gets that class definition guidance. That's the power of encoding expertise."
+> "YOUR knowledge just made this tool smarter. That took ten minutes. And every case this skill touches from now on gets that class definition guidance. That's the power of encoding expertise."
 
 **Pause.** Let it land. Then:
 
-> "Now you're going to do this on your own."
+> "Now you're going to do this on your own — but focused. Each part of the room tackles one piece of Rule 23(a)."
 
 ---
 
-## PHASE 5: You Build — Constrained Exercise (0:40 - 1:10)
+## PHASE 5: You Build — 4-Zone Rule 23(a) Exercise (0:25 - 0:45)
 
-### 0:40 — Task Introduction (3 min)
+### 0:25 — Task Introduction (3 min)
 
 **Say** (to the instructor):
-> "[Instructor], can you share the exercise link with the class?"
+> "[Instructor], can you share the exercise link and assign zones?"
 
-**Instructor** puts the Google Doc link on the board/projector/LMS.
-
-**Say**:
-> "Your turn. [Instructor] is sharing a link to your exercise template. You're going to add a section to the case-valuation skill. The section: **Settlement Fairness Analysis**."
->
-> "When a class action settles, a court has to approve it. There are specific factors courts look at. Your job: encode those factors into a skill section that an AI can use."
->
-> "You need three things: (1) the factors courts consider, (2) a red-flag checklist, and (3) GREEN/YELLOW/RED classification. Work in pairs. You have 25 minutes."
+**Instructor** puts the Google Doc link on the board/projector/LMS and announces zone assignments:
+- **Left side** → Zone 1: Numerosity
+- **Center-left** → Zone 2: Commonality
+- **Center-right** → Zone 3: Typicality
+- **Right side** → Zone 4: Adequacy
 
 **Say**:
-> "If you're stuck, look at how the triage skill does GREEN/YELLOW/RED. Use the template in the doc. [Instructor] is walking the room — law questions go to them. If you need me specifically, wave at the camera or drop a question in your Google Doc and I'll see it."
+> "Your turn. You're in groups of three. Each zone tackles ONE Rule 23(a) prerequisite — the one on your section of the Google Doc.
+>
+> You need three things: (1) allegations guidance — what specific facts should the AI allege for your prerequisite, (2) a strength/weakness checklist — GREEN, YELLOW, RED indicators, and (3) a Valenzuela-specific analysis — how does this case score on your prerequisite.
+>
+> You have 20 minutes. At the end, we're going to take the best section from each zone, assemble them into one skill, and test it live on the Valenzuela facts. Your work goes into a working tool."
 
-### 0:43 — Students Work In-Person, You Monitor Remotely (7 min)
+**Say**:
+> "If you're stuck, the exercise doc has hints for your specific prerequisite. [Instructor] is walking the room for law questions. I'm watching the Google Doc from here and dropping comments. Let's go."
 
-**Instructor**: Walk the room. Coach pairs face-to-face. This is where being in-person matters most.
+### 0:28 — Students Work, You Monitor Remotely (7 min)
 
-**You**: Open each pair's Google Doc in browser tabs. Watch them write in real-time. Drop quick comments or suggestions in the margins ("Good factor — what would make it YELLOW vs RED?"). Flag strong work to instructor via DM.
+**Instructor**: Walk the room. Coach groups face-to-face. This is where being in-person matters most. Pay special attention to Zone 2 (Commonality) — it's the hardest post-*Wal-Mart v. Dukes*.
 
-**Look for**: Pairs making interesting judgment calls. Note which docs you'll pull up for the debrief demo.
+**You**: Open the shared Google Doc. Watch groups write in real-time. Drop quick comments in the margins ("Good — but what specific NUMBER would you allege for numerosity?" or "Think about what common question links ALL class members, not just Marina").
 
-### 0:50 — Micro-Discussion #1 (3 min)
+**Look for**: Groups making strong arguments. Note which section from each zone you'll use for the assembly debrief.
+
+**DM the instructor**: "Zone 1, Group B has great numerosity work" or "Zone 3 looks stuck — can you check on them?"
+
+### 0:35 — Micro-Discussion (3 min)
 
 **Instructor** gets the room's attention: "Pens down for two minutes."
 
 **Say** (from screen):
-> "Quick check-in. Who's stuck on what factors to include?"
+> "Quick check-in. Which prerequisite feels easiest to allege for Valenzuela? Which is hardest?"
 
-**Instructor** calls on 2-3 students. If you can't hear clearly, instructor repeats the answer.
+**Instructor** calls on 2-3 students from different zones.
 
-> "Did anyone find an edge case — something where it's not clear if a settlement is fair or not?"
+> "Did anyone find a fact from the case that does double duty — supports more than one prerequisite?"
 
 Take 1-2 answers. Say:
-> "That ambiguity? That's exactly what a skill needs to capture. Add it as a YELLOW condition."
+> "That's exactly what a good skill captures — the connections between factors. Add a note about that in your section."
 
-**Instructor**: "Back to work."
+**Instructor**: "Back to work. Five more minutes."
 
-### 0:53 — Students Continue, You Monitor Docs (7 min)
+### 0:38 — Final Writing (7 min)
 
-**Instructor** continues walking the room. **You** continue monitoring Google Docs.
+**Instructor** continues walking the room. **You** continue monitoring the Google Doc.
 
-**DM the instructor**: "Pair 3 has great factors but no red flags yet" or "Pair 7's work is strong — let's use theirs in the debrief."
+**You**: Finalize which section from each zone you'll use in the assembly. Copy them into your Claude session so you're ready to paste immediately.
 
-### 1:00 — Micro-Discussion #2 (3 min)
+**DM the instructor**: "I'm pulling Zone 1 Group C, Zone 2 Group A, Zone 3 Group D, Zone 4 Group B for the debrief. Anything you'd swap?"
 
-**Instructor** pauses the room again.
+### 0:45 — Pencils Down
+
+**Instructor**: "Time. Let's see what you built."
+
+---
+
+## PHASE 6: Assembly Debrief (0:45 - 0:53)
+
+### 0:45 — The Assembly (5 min)
 
 **Say**:
-> "Second check-in. Who made a judgment call the AI couldn't make for them? What was it?"
+> "Here's what we're doing. I picked the strongest section from each zone. I'm going to paste all four into the certification skill — numerosity, commonality, typicality, adequacy — and run the Valenzuela case. Let's see if 60 people can build a Rule 23(a) playbook in 20 minutes."
 
-**Instructor** calls on 2-3 students.
+**DO**: Paste the four selected sections into the `class-action-certification` skill. Do this quickly — speed matters more than perfection. Share your screen so students can see their words going into the tool.
 
-> "What's the hardest thing to turn into a checklist?"
+**Run the prompt**:
+> "Draft the Rule 23(a) class action allegations for Valenzuela v. Lakefront Mobility, Inc. using the case facts provided."
 
-Take 1-2 answers. This usually surfaces great insights about the limits of codification.
+Show the output. Each prerequisite should be addressed using the students' own framework.
 
-> "That tension — between what can be checked off and what requires judgment — that's the human-AI boundary. Capture it. Add a note in your skill that says 'Requires attorney judgment.'"
+**Say**:
+> "Look at that. Numerosity — from Zone 1. Commonality — Zone 2. Typicality — Zone 3. Adequacy — Zone 4. The class just built a complete Rule 23(a) playbook."
 
-**Instructor**: "Last five minutes — wrap up your sections."
+### 0:50 — Reflection + Takeaway (3 min)
 
-### 1:03 — Final Writing (5 min)
-
-**You**: Finalize which 1-2 Google Docs you'll pull up for the debrief. Copy the best sections into your Claude session so you're ready to test immediately.
-
-### 1:08 — Pencils Down (2 min buffer)
-
-Collect or note which pairs you'll demo. Transition to debrief.
-
----
-
-## PHASE 6: Debrief + What Now (1:10 - 1:20)
-
-### 1:10 — Live Test (5 min)
-
-**DO**: Take 1-2 student sections. Type or paste them into the case-valuation skill (or approximate them — speed matters more than perfection here).
-
-Run a settlement scenario:
-> "The pharma company offers a $50 million settlement for the 2 million contaminated medication units. Average per-person payout: $25. Attorneys' fees: 33%. A claims process requires proof of purchase."
-
-Show the output using the student's fairness criteria.
-
-**Ask the class**: "Does this analysis hold up? What would you change?"
-
-**Ask the instructor**: "Would this pass muster in a fairness hearing?"
-
-### 1:15 — Reflection + Takeaway (5 min)
-
-**Quick round** (point to 3-4 students):
+**Quick round** (point to 2-3 students):
 > "What surprised you?"
-> "Where did you make a judgment call?"
+> "Where did your group make a judgment call the AI couldn't make?"
 
 **The takeaway** (say this or your version):
-> "Every legal framework in your head — every checklist you'll develop in practice, every playbook your firm has — can become a skill. The AI handles volume and consistency. YOU provide the judgment it can't generate. That's the division of labor. And the lawyers who figure this out first will have a real advantage."
+> "60 people, 20 minutes, four zones — and you have a working Rule 23(a) skill for your case. Every legal framework in your head can become a skill like this. The AI handles volume and consistency. YOU provide the judgment it can't generate. That's the division of labor."
 
-**Hand to instructor** for the assignment:
-> "[Instructor], over to you for the follow-up."
+**The meta-irony** (if it hasn't come up yet):
+> "One more thing. You just used AI to build a tool that analyzes class action complaints about AI discrimination. You're using AI to sue a company for using AI badly. That's not a contradiction — that's the point. AI is just a tool. The question is whether the humans using it apply judgment. TalentSift didn't. You are."
 
-Instructor assigns: Refine your section → test with 3 scenarios → write 1 paragraph on what AI got right vs. wrong → submit.
+**Hand to instructor**:
+> "[Instructor], over to you."
+
+Instructor can assign follow-up: use the class-built skill to assist with the Valenzuela complaint assignment.
 
 ---
 
-## BUFFER (1:20 - 1:30)
+## BUFFER (0:53 - 1:00)
 
 Use for:
 - **Q&A** (most likely)
 - **Extended demo**: Show skills composing — triage → certification → valuation
 - **Career framing**: "What legal tasks would benefit most from this approach?"
-- **Setup help**: If anyone wants to try Claude Code at home
+- **Assignment connection**: "How might this change what you draft for the Valenzuela complaint?"
 
 **If someone asks "Will AI replace lawyers?"**:
 > "No. But lawyers who know how to work with AI will replace lawyers who don't. What you built today — encoding legal expertise into tools — that's a skill most practicing lawyers don't have yet."
@@ -362,9 +326,9 @@ Use for:
 - For the exercise: rely entirely on Google Docs for monitoring. Drop comments in docs instead of verbal feedback.
 
 ### If students are stuck during the exercise
-- Ask instructor via DM to nudge specific pairs ("Pair 4 has a blank doc — can you check on them?")
-- Drop a hint as a comment in their Google Doc: "Start here — what's the FIRST thing a court looks at in a fairness hearing?"
-- Instructor can pair a stuck duo with one that's done
+- Ask instructor via DM to nudge specific groups ("Zone 2, Group C has a blank doc — can you check on them?")
+- Drop a hint as a comment in their Google Doc: "Start here — what NUMBERS from the fact pattern support numerosity?"
+- Instructor can pair a stuck group with one that's progressing
 
 ### If the instructor pushback goes too far in Phase 3/4
 - That's actually good — it models real expert skepticism
@@ -373,7 +337,7 @@ Use for:
 ### If you run long on Phases 1-3
 - Steal from the buffer, not from Phase 4 or 5
 - Phase 4 (We Build Together) is non-negotiable — it's the design's core
-- Phase 5 can compress to 20 min if needed (skip one micro-discussion)
+- Phase 5 can compress to 15 min if needed (skip the micro-discussion)
 
 ### Hybrid-specific issues
 - **Students talking to each other, not to the screen**: That's fine during the exercise. For Phase 4, the instructor directs: "Tell [your name] what you think — they're typing it live."
@@ -386,9 +350,8 @@ Use for:
 
 | Clock | You Should Be At | If Behind |
 |-------|-------------------|-----------|
-| 0:10 | Starting Phase 2 | Cut one AI-without-skill example |
-| 0:20 | Starting Phase 3 | Show 2 patterns instead of 3 |
-| 0:30 | Starting Phase 4 | This is the hard boundary — Phase 4 STARTS here |
-| 0:40 | Starting Phase 5 | Don't compress — steal from buffer |
-| 1:10 | Starting Phase 6 | Skip one student demo if needed |
-| 1:20 | Done or in buffer | You're on track |
+| 0:08 | Starting Phase 3 | Cut one before/after example |
+| 0:15 | Starting Phase 4 | Hard boundary — Phase 4 starts here |
+| 0:25 | Starting Phase 5 | Don't compress — steal from buffer |
+| 0:45 | Starting Phase 6 | Skip one zone's demo if needed |
+| 0:53 | Done or in buffer | You're on track |

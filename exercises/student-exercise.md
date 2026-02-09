@@ -1,158 +1,239 @@
-# Exercise: Build a Settlement Fairness Analysis Section
-## Add to the Case Valuation Skill
+# Exercise: Build Rule 23(a) Allegations Guidance
+## Valenzuela v. Lakefront Mobility, Inc.
 
-**Time**: 25 minutes | **Format**: Work in pairs
+**Time**: 20 minutes | **Format**: Groups of 3, assigned by zone
 
 ---
 
 ## Your Task
 
-Add a **"Settlement Fairness Analysis"** section to the `case-valuation` skill. This section should help an AI evaluate whether a proposed class action settlement is fair to class members — the analysis a court performs at a Rule 23(e) fairness hearing.
+Your zone tackles ONE Rule 23(a) prerequisite. Build a skill section that helps an AI draft the class action allegations for that prerequisite — using the Valenzuela case you're already working on.
+
+### Your Zone Assignment
+
+| Zone | Prerequisite | Your Question |
+|------|-------------|---------------|
+| **Zone 1** | Numerosity | Are the class members so numerous that joinder is impracticable? |
+| **Zone 2** | Commonality | Are there questions of law or fact common to the class? |
+| **Zone 3** | Typicality | Are the named plaintiff's claims typical of the class? |
+| **Zone 4** | Adequacy | Will the representative party fairly and adequately protect the class? |
 
 ### You Need to Create:
 
-1. **3-5 factors** a court considers when deciding whether to approve a settlement
-2. **A checklist** of red flags that suggest an unfair settlement
-3. **A GREEN/YELLOW/RED classification** for settlement fairness
+1. **Allegations guidance**: What specific facts should the AI allege for your prerequisite?
+2. **Strength/weakness checklist**: GREEN/YELLOW/RED indicators
+3. **Valenzuela-specific analysis**: How does this case score?
+
+At the end, we'll assemble the best section from each zone into one complete Rule 23(a) skill and test it live.
 
 ---
 
-## Template (Start Here)
+## Key Facts from Valenzuela (Quick Reference)
 
-Copy this and fill it in. The parts in `[brackets]` are where YOUR legal knowledge goes.
+- **Plaintiff**: Marina Valenzuela, 55, MBA (U of C Booth), 25 years experience
+- **Defendant**: Lakefront Mobility, Inc. (LMI), 2,800 employees nationwide
+- **AI Tool**: TalentSift IQ — auto-rejects candidates scoring below 70, no human review
+- **Timeline**: TalentSift implemented late 2024; Marina applied Feb. 2026
+- **Statistics (Q1 2025)**: 31,500 applicants screened; 19,200 auto-rejected (61%)
+  - Auto-rejection rate: women over 40 = **78%** | men under 40 = **49%**
+  - Auto-rejection rate: all applicants over 55 = **82%**
+- **Comparator**: Male colleague, 38, less experience — got an interview for same role
+- **Other reports**: 3 women over 40 applied (different positions), all instantly rejected; 1 man, 64, also instantly rejected
+- **LMI claims**: "committed to a diverse workforce" using "advanced AI to remove human bias"
+
+---
+
+## Templates by Zone
+
+Find YOUR zone below. Copy the template and fill it in.
+
+---
+
+### ZONE 1: Numerosity
 
 ```markdown
-## Settlement Fairness Analysis
+## Numerosity — Rule 23(a)(1)
 
-When evaluating whether a proposed class action settlement is fair, adequate, and reasonable under Rule 23(e), assess the following factors.
+### Allegations Guidance
 
-### Fairness Factors
+When alleging numerosity for an AI hiring discrimination case, the AI should:
 
-#### Factor 1: [Name this factor]
-**Question**: [What should the AI ask about this factor?]
-**GREEN**: [What does a good answer look like?]
-**YELLOW**: [What's borderline?]
-**RED**: [What's clearly unfair?]
+1. **Identify the class size**: [What numbers from the case support this? Think about how many applicants were screened, how many were auto-rejected]
+2. **Show joinder is impracticable**: [Why can't these individuals just sue together? What makes individual suits impractical?]
+3. **Identify the geographic spread**: [Where are these applicants located?]
 
-#### Factor 2: [Name this factor]
-**Question**: [What should the AI ask?]
-**GREEN**: [Good]
-**YELLOW**: [Borderline]
-**RED**: [Unfair]
+### Key Facts to Allege
+- [ ] [Specific fact from the Valenzuela case that supports numerosity]
+- [ ] [Another specific fact]
+- [ ] [Another specific fact]
 
-#### Factor 3: [Name this factor]
-**Question**: [What should the AI ask?]
-**GREEN**: [Good]
-**YELLOW**: [Borderline]
-**RED**: [Unfair]
+### Strength/Weakness Checklist
 
-[Add more factors if needed]
+#### GREEN — Strong Numerosity
+- [ ] [What makes numerosity clearly satisfied?]
+- [ ] [What numbers/facts make this easy?]
 
-### Red Flag Checklist
+#### YELLOW — Arguable Numerosity
+- [ ] [What would make this borderline?]
 
-Flags that suggest closer scrutiny is needed:
+#### RED — Weak Numerosity
+- [ ] [What would make this fail?]
 
-- [ ] [Red flag 1 — describe what to watch for]
-- [ ] [Red flag 2]
-- [ ] [Red flag 3]
-- [ ] [Red flag 4]
-- [ ] [Red flag 5]
-
-### Classification
-
-#### GREEN — Fair Settlement
-**Criteria**: [When should the AI classify a settlement as fair?]
-**All present**:
-- [ ] [Criterion 1]
-- [ ] [Criterion 2]
-- [ ] [Criterion 3]
-
-#### YELLOW — Needs Scrutiny
-**Criteria**: [When is it borderline?]
-**One or more present**:
-- [ ] [Issue 1]
-- [ ] [Issue 2]
-
-#### RED — Likely Unfair
-**Criteria**: [When should the AI flag it as problematic?]
-**One or more present**:
-- [ ] [Problem 1]
-- [ ] [Problem 2]
-
-### Output Format
-
+### Valenzuela Analysis
+**Rating**: [GREEN / YELLOW / RED]
+**Because**: [Why does this case score this way on numerosity?]
 ```
-## SETTLEMENT FAIRNESS ASSESSMENT
 
-**Case**: [Name]
-**Proposed Settlement**: $[Amount]
-**Class Size**: [Number]
-**Per-Member Recovery**: $[Amount]
-
-### CLASSIFICATION: [GREEN / YELLOW / RED]
-
-### Factor Analysis
-| Factor | Rating | Notes |
-|--------|--------|-------|
-| [Factor 1] | G/Y/R | |
-| [Factor 2] | G/Y/R | |
-| [Factor 3] | G/Y/R | |
-
-### Red Flags Identified
-- [Any triggered red flags]
-
-### Recommendation
-[Fair / Needs modification / Object]
-```
-```
+**Hints for Zone 1**:
+- The statistics mention 31,500 applicants screened and 19,200 auto-rejected in just Q1 2025. What do those numbers tell you about class size?
+- Generally, courts find numerosity where the class exceeds 40 members. How does Valenzuela compare?
+- Think about geographic spread — LMI has 2,800 employees nationwide. Where are applicants located?
+- Why is joinder impracticable here? Think about applicants who may not even know they were auto-rejected by AI.
 
 ---
 
-## Hints (If You're Stuck)
+### ZONE 2: Commonality
 
-### What Factors Do Courts Actually Consider?
+```markdown
+## Commonality — Rule 23(a)(2)
 
-Think about what a judge asks at a fairness hearing. Some starting points:
+### Allegations Guidance
 
-- How does the settlement amount compare to the best possible recovery at trial?
-- Are class members getting meaningful compensation?
-- How were the negotiations conducted? (arm's length? Or did the lawyers just agree quickly?)
-- What do the attorneys' fees look like relative to the class recovery?
-- How complex/risky would trial be?
-- Did any class members object?
+When alleging commonality for an AI hiring discrimination case, the AI should:
 
-### What Are Settlement Red Flags?
+1. **Identify common questions**: [What questions of law or fact are shared by ALL class members?]
+2. **Show the common conduct**: [What did the defendant do that affected everyone the same way?]
+3. **Address Wal-Mart v. Dukes**: [How does this case avoid the individualized-decision problem from Dukes?]
 
-Think about settlements that have been rejected or criticized:
+### Common Questions to Allege
+- [ ] [Common question 1 — something all class members share]
+- [ ] [Common question 2]
+- [ ] [Common question 3]
 
-- Attorneys get millions, class members get coupons
-- Settlement requires claims process so complex few will file
-- "Cy pres" distributions go to charity instead of class members
-- Class counsel negotiated fees before negotiating class relief
-- Reversionary clause sends unclaimed funds back to defendant
+### Strength/Weakness Checklist
 
-### How Does the GREEN/YELLOW/RED Pattern Work?
+#### GREEN — Strong Commonality
+- [ ] [What makes commonality clearly satisfied?]
+- [ ] [What facts show a uniform policy?]
 
-Look at how `class-action-triage` does it:
+#### YELLOW — Arguable Commonality
+- [ ] [What might the defendant argue creates individual issues?]
 
-- **GREEN**: All criteria clearly met → proceed with confidence
-- **YELLOW**: Some concerns but potentially addressable → investigate further
-- **RED**: Fundamental problems → object or reject
+#### RED — Weak Commonality
+- [ ] [What would destroy commonality?]
 
-Apply the same logic: a GREEN settlement clearly benefits the class. A RED settlement primarily benefits lawyers or the defendant.
+### Valenzuela Analysis
+**Rating**: [GREEN / YELLOW / RED]
+**Because**: [Why does this case score this way on commonality?]
+```
+
+**Hints for Zone 2**:
+- *Wal-Mart v. Dukes* (2011) rejected class certification because the company lacked a uniform policy — each store manager made individual hiring decisions. How is TalentSift IQ different?
+- The common question here isn't "Was each person discriminated against?" It's: "Does TalentSift IQ's algorithm systematically discriminate against [protected class]?"
+- Think about what makes an algorithm-based case STRONGER for commonality than a human-decision case: the same code runs on every applicant.
+- What about the difference between age claims and sex claims? Does that create separate common questions?
 
 ---
 
-## Test Scenario
+### ZONE 3: Typicality
 
-If you get a chance to test your section, use this case:
+```markdown
+## Typicality — Rule 23(a)(3)
 
-> **The Pharma Settlement**: The pharma company that sold 2 million contaminated blood pressure medication units offers a $50 million settlement. Terms:
-> - Per-member average: $25 (before fees)
-> - Attorneys' fees: 33% ($16.5 million)
-> - Claims process: submit proof of purchase + medical records
-> - Unclaimed funds: revert to defendant after 18 months
-> - No admission of liability
-> - Class members who suffered liver damage get the same as those with no symptoms
+### Allegations Guidance
 
-Does your section flag the right issues?
+When alleging typicality for an AI hiring discrimination case, the AI should:
+
+1. **Show the named plaintiff's claims arise from the same conduct**: [How is Marina's experience representative?]
+2. **Identify shared injury**: [What injury does Marina share with the class?]
+3. **Anticipate defenses**: [What might the defendant argue makes Marina atypical?]
+
+### Key Facts to Allege
+- [ ] [Fact showing Marina's claim is typical of the class]
+- [ ] [Fact showing she was subject to the same process as others]
+- [ ] [Fact addressing a potential defense against typicality]
+
+### Strength/Weakness Checklist
+
+#### GREEN — Strong Typicality
+- [ ] [What makes typicality clearly satisfied?]
+- [ ] [What shows the named plaintiff is like the class?]
+
+#### YELLOW — Arguable Typicality
+- [ ] [What unique facts about Marina might be a problem?]
+
+#### RED — Weak Typicality
+- [ ] [What would make Marina a bad representative?]
+
+### Valenzuela Analysis
+**Rating**: [GREEN / YELLOW / RED]
+**Because**: [Why does this case score this way on typicality?]
+```
+
+**Hints for Zone 3**:
+- Marina was screened by the same TalentSift IQ algorithm as every other applicant. Same tool, same threshold (< 70 = reject), same lack of human review.
+- But think about defenses: Marina has claims for BOTH age (55) AND sex discrimination. Does that make her atypical of class members who only have one claim?
+- What about her specific position (VP of Business Transformation)? Does the algorithm treat VP applicants differently than analyst applicants?
+- The male colleague (age 64) who was also rejected — does he undercut Marina's sex discrimination claim, or support the age discrimination claim?
+
+---
+
+### ZONE 4: Adequacy
+
+```markdown
+## Adequacy — Rule 23(a)(4)
+
+### Allegations Guidance
+
+When alleging adequacy for an AI hiring discrimination case, the AI should:
+
+1. **Representative adequacy**: [Why is the named plaintiff an adequate representative?]
+2. **No conflicts with the class**: [Are there conflicts between the named plaintiff and class members?]
+3. **Counsel adequacy**: [What should be alleged about class counsel?]
+
+### Key Facts to Allege
+- [ ] [Fact showing Marina can adequately represent the class]
+- [ ] [Fact showing no conflicts of interest]
+- [ ] [Fact about counsel (or what information is needed)]
+
+### Strength/Weakness Checklist
+
+#### GREEN — Strong Adequacy
+- [ ] [What makes adequacy clearly satisfied?]
+- [ ] [What shows the representative is a good fit?]
+
+#### YELLOW — Arguable Adequacy
+- [ ] [What potential conflicts might exist?]
+
+#### RED — Weak Adequacy
+- [ ] [What would disqualify the representative?]
+
+### Valenzuela Analysis
+**Rating**: [GREEN / YELLOW / RED]
+**Because**: [Why does this case score this way on adequacy?]
+```
+
+**Hints for Zone 4**:
+- Adequacy has two parts: (1) the named plaintiff and (2) class counsel.
+- For Marina as representative: Is there anything in her background that creates a conflict with other class members? Think about her severance from Prairie Health — she signed a release of claims. Does that matter here?
+- Marina has claims for both age AND sex discrimination. Could that create a conflict with class members who only have one type of claim?
+- For counsel adequacy: you may not have specific facts about counsel yet — that's OK. What SHOULD be alleged? (Experience with class actions, resources to litigate, no conflicts)
+- Think about whether the 64-year-old male applicant's interests align with Marina's, or whether they need separate representatives.
+
+---
+
+## How the GREEN/YELLOW/RED Pattern Works
+
+Look at how the `class-action-triage` skill classifies cases:
+
+| Level | Meaning | Action |
+|-------|---------|--------|
+| **GREEN** | Prerequisite clearly satisfied | Allege with confidence |
+| **YELLOW** | Some concerns, potentially addressable | Allege but flag risks |
+| **RED** | Fundamental problems | May need to rethink the class |
+
+---
+
+## When You're Done
+
+Your section will be assembled with the other three zones into a complete Rule 23(a) skill. The guest lecturer will paste all four into a certification analysis tool and run the Valenzuela facts through it — live, on screen. Your work becomes a working tool.

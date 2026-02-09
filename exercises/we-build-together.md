@@ -1,5 +1,5 @@
 # Phase 4: We Build Together
-## Collaborative Class Definition Drafting Section
+## Collaborative Class Definition Drafting — Valenzuela v. LMI
 
 This is the template you'll build INTO during Phase 4. Start with this skeleton displayed on screen, then fill it with student and instructor contributions.
 
@@ -14,7 +14,7 @@ Show the class the gap in the certification skill's output template:
 [Proposed class definition]
 ```
 
-**Say**: "There's no guidance here. The AI will just wing it. Let's fix that."
+**Say**: "There's no guidance here. The AI will just wing it. And you're literally drafting a class definition for Valenzuela right now. Let's fix this skill together."
 
 ---
 
@@ -27,116 +27,133 @@ By the end of Phase 4, the skill should have something like this added. **Don't 
 
 When proposing a class definition, construct it using the following elements and validate against the quality checklist.
 
+### Key Questions (Valenzuela-Specific)
+
+- [ ] **Who's in?**
+  - All applicants screened by TalentSift IQ? (broadest)
+  - All applicants auto-rejected with score < 70? (narrower)
+  - Only applicants from protected classes (women, applicants over 40)? (narrowest)
+  - Consider: the algorithm ran on ALL applicants — the class should include all who were subjected to it
+- [ ] **Temporal scope**
+  - Start: When LMI implemented TalentSift IQ (late 2024)
+  - End: Date of filing or date TalentSift is discontinued
+  - Consider: statistical data is from Q1 2025 — but the algorithm ran before and after that quarter
+- [ ] **Position scope**
+  - All positions screened by TalentSift? Or only director/VP-level roles (where statistics were gathered)?
+  - Consider: the fact pattern mentions "director and senior director roles" for the statistics
+- [ ] **Subclasses**
+  - Age discrimination subclass (ADEA): All applicants over 40 auto-rejected by TalentSift IQ
+  - Sex discrimination subclass (Title VII): All female applicants auto-rejected by TalentSift IQ
+  - Or unified: All applicants auto-rejected, with separate claims
+
 ### Required Elements
 
 Every class definition must address:
 
-- [ ] **Temporal scope**: Define the start and end dates of the class period
-  - Start: When did the wrongful conduct begin? (or reasonable discovery date)
-  - End: Date of filing, date of notice, or date conduct ceased
-- [ ] **Geographic scope**: Specify jurisdictions covered
-  - National, statewide, or specific jurisdictions
-  - Consider choice-of-law implications
+- [ ] **Temporal scope**: Define start and end dates of the class period
+  - Start: When TalentSift IQ was first used (late 2024)
+  - End: Date of filing or date the tool is discontinued
+- [ ] **Geographic scope**: Nationwide (LMI has 2,800 employees across the U.S.)
 - [ ] **Class membership criteria**: Must be objective and verifiable
-  - Identifiable from defendant's records (purchase records, employment files, account data)
-  - No subjective criteria ("people who felt misled")
-  - No merits-based criteria ("people who were harmed by...")
-- [ ] **Nexus to defendant's conduct**: Connect class membership to the specific wrongful act
-  - "All persons who purchased [product] during [period]"
-  - NOT "All persons injured by [product]" (that's a merits question)
-- [ ] **Standard exclusions**: Carve out parties who shouldn't be in the class
-  - Defendant, its officers, directors, and employees
-  - Members of the judiciary assigned to the case
-  - Persons who timely opt out
+  - Identifiable from LMI's applicant tracking system records
+  - Based on whether TalentSift IQ was used to screen the application
+  - NOT based on subjective criteria or injury outcome
+- [ ] **Nexus to defendant's conduct**: Screened by TalentSift IQ with auto-rejection threshold
+- [ ] **Standard exclusions**: LMI officers, directors, employees; judiciary; persons who timely opt out
 
 ### Quality Checklist
 
 Before finalizing, verify:
 
 - [ ] Can class membership be determined WITHOUT reaching the merits?
+  - YES: "All applicants screened by TalentSift IQ" is determinable from records
+  - CAUTION: "All applicants discriminated against by TalentSift IQ" would be merits-based
 - [ ] Could a third party determine membership from objective records?
-- [ ] Is the class neither too broad (uninjured persons) nor too narrow (excludes legitimate members)?
-- [ ] Does the definition avoid "fail-safe" problems (class defined by success on the merits)?
-- [ ] Are subclasses needed for state law variations?
+- [ ] Is the class neither too broad (all LMI applicants ever) nor too narrow (only Marina)?
+- [ ] Does the definition avoid "fail-safe" problems?
+- [ ] Are subclasses needed for ADEA vs. Title VII claims?
 
-### Common Pitfalls
+### Common Pitfalls (Valenzuela-Specific)
 
-- **Merits-based definitions**: "All persons harmed by..." requires proving harm to determine membership
-- **Fail-safe class**: Definition where you can only be a member if you win (e.g., "all persons overcharged")
-- **Overbreadth**: Capturing persons with no injury or no connection to the conduct
-- **Underbreadth**: Excluding legitimate class members through unnecessary restrictions
-- **Subjective criteria**: Anything requiring individual testimony to determine membership
+- **Merits-based definition**: "All applicants discriminated against by TalentSift IQ" — requires proving discrimination to determine membership
+- **Fail-safe class**: "All applicants who were wrongly rejected" — you can only be a member if you win
+- **Overbreadth**: Including applicants who were screened by TalentSift IQ but actually advanced (score ≥ 70)
+- **Underbreadth**: Limiting to women over 40 when the algorithm may also discriminate against other groups
+- **Missing temporal bounds**: Must specify when TalentSift was implemented
 
 ### Red Flags
 
-- [ ] Class defined by injury outcome rather than exposure to conduct
-- [ ] Class requires individual proof of reliance to determine membership
-- [ ] Definition uses subjective terms ("consumers who were misled")
+- [ ] Class defined by outcome ("applicants who were discriminated against") rather than process ("applicants screened by TalentSift IQ")
 - [ ] No temporal boundaries
+- [ ] Definition uses subjective terms ("qualified applicants who deserved interviews")
 - [ ] Fail-safe definition (membership = winning on the merits)
+- [ ] Ignoring the subclass question (age vs. sex claims may need separate treatment)
 
-### Output Format
-
-When drafting a class definition, provide:
+### Sample Class Definition
 
 **Proposed Definition**:
-> All [persons/entities] who [action connecting to defendant's conduct] in [geographic scope] during the period [start date] through [end date], excluding [standard exclusions].
+> All persons who applied for employment at Lakefront Mobility, Inc. and whose applications were screened using the TalentSift IQ tool during the period from [implementation date in late 2024] through [date of filing], and who received an automated rejection without human review of their application.
 
-**Subclass Definitions** (if applicable):
-> [Subclass definition for state law variations or distinct injury types]
+**Proposed Subclasses**:
+> **Age Subclass**: All members of the class who were age 40 or older at the time of their application.
+>
+> **Sex Subclass**: All female members of the class.
 
 **Definition Rationale**:
-- Why these temporal bounds: [explanation]
-- Why these membership criteria: [explanation]
-- Ascertainability method: [how membership is verified]
+- Why these temporal bounds: TalentSift IQ was the instrument of the alleged discrimination
+- Why these membership criteria: Objective, verifiable from LMI's applicant tracking system
+- Ascertainability method: LMI's ATS records show which applicants were screened by TalentSift IQ and their disposition
 ```
 
 ---
 
 ## Facilitation Flow
 
-### Step 1: Elicit Elements (4 min)
+### Step 1: "Who's in the Valenzuela class?" (3 min)
 
-**Ask**: "What makes a good class definition? What elements does it need?"
+**Ask**: "All applicants? Only those auto-rejected? Only women over 40?"
 
 If students stall, prompt:
-- "What boundaries does a class need?"
-- "How do you know who's IN the class?"
-- "What timeframe matters?"
+- "Think about what Marina has in common with other applicants"
+- "The statistics show 31,500 applicants screened. Are they all in the class?"
+- "What about the 64-year-old man who was also rejected?"
 
-**Type their answers** into the Required Elements section as they say them.
+**Type their answers** into the Key Questions section as they say them.
 
-### Step 2: Instructor Nuance (2 min)
+### Step 2: Temporal Scope + Subclasses (3 min)
 
-**Ask instructor**: "What's the most common mistake you see in class definitions?"
+**Ask**: "When does the class start? TalentSift was implemented in late 2024. The data is from Q1 2025. Marina applied in February 2026."
+
+**Then**: "Do you need subclasses — one for age, one for sex? Or one unified class?"
+
+This will generate real debate. Let it run.
+
+### Step 3: Instructor Validation (1 min)
+
+**Ask instructor**: "Would this class definition survive a motion to dismiss? What would you tighten?"
 
 Likely answers:
-- Defining by injury rather than exposure
-- Fail-safe definitions
-- Missing temporal bounds
+- Need to be more specific about the temporal start date
+- Consider whether the auto-rejected-only definition is too narrow
+- Subclasses may be necessary given different statutory frameworks (ADEA vs. Title VII)
 
-**Type into** Common Pitfalls section.
-
-### Step 3: Student Red Flag (1 min)
-
-**Ask one student**: "Give me a RED FLAG — something that should never be in a class definition."
-
-**Type into** Red Flags checklist.
+**Type into** the quality checklist.
 
 ### Step 4: Test It (2 min)
 
-**Save and run** the pharma case again. Show the new output includes a class definition.
+**Save and run** the Valenzuela facts again. Show the new output includes a class definition.
 
-**Money line**: "YOUR knowledge just made this tool smarter. Eight minutes."
+**Money line**: "YOUR knowledge just made this tool smarter. Ten minutes."
 
 ---
 
 ## Backup: If Students Are Quiet
 
-If you get silence when asking for elements, try these prompts:
+If you get silence when asking for elements, try these concrete questions:
 
-1. "Think about the pharma case. 2 million units sold. How do you define who's in the class? Everyone who bought the medication? Everyone who took it? Everyone who got sick?"
-2. "When does the class start? When the first contaminated unit shipped? When the recall happened?"
-3. "[Instructor], what would a judge want to see in this definition?"
+1. "Marina was auto-rejected. A 38-year-old man with less experience got an interview. A 64-year-old man was also rejected. Who's in the class — just the women? Just the older applicants? Everyone?"
+2. "The statistics are from Q1 2025. But TalentSift was running before that, and Marina applied in 2026. What time period covers the class?"
+3. "LMI says it's 'committed to diversity' and uses AI to 'remove human bias.' Does that language help or hurt the class definition?"
+4. "[Instructor], what would a judge want to see in this definition?"
 
-These concrete questions are easier to answer than abstract "what elements does it need?"
+These specific questions tied to the Valenzuela facts are easier to answer than abstract "what elements does it need?"
